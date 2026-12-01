@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://trevents.labs.trlibrary.com/calendar.ics
 BEGIN:VEVENT
 UID:72ffbb8a6f6a8fea@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270111
 SUMMARY:In the Room: Sixty Years on the Front Lines of History
@@ -32,42 +32,8 @@ CATEGORIES:Theodore Roosevelt Presidential Library,In person,Paid,Exhibitio
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:b140a4faadf34a1f@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
-DTSTART:20261101T150000Z
-DTEND:20261130T220000Z
-SUMMARY:November State-of-the-Month
-DESCRIPTION:In person\n\nEach month\, we (randomly) choose one state\, and 
- in-person visitors from that state will receive a special 10% discount on 
- all bookstore purchases. November’s State-of-the-Month is . . . KANSAS!\
- n\nListed by Theodore Roosevelt Inaugural Site\n\nhttps://www.trsite.org/e
- vents/november-state-of-the-month
-LOCATION:Theodore Roosevelt Inaugural Site\, 641 Delaware Ave\, Buffalo\, N
- Y
-URL:https://www.trsite.org/events/november-state-of-the-month
-CATEGORIES:Theodore Roosevelt Inaugural Site,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:6534120cd5a496b0@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
-DTSTART:20261130T234500Z
-DTEND:20261201T011500Z
-SUMMARY:The Panama Canal: Power\, Politics\, and Ambition
-DESCRIPTION:Virtual · Paid\n\nHistorian Ralph Nurnberger argues why the Pa
- nama Canal can be seen as either a landmark achievement of American diplom
- acy or a symbol of U.S. arrogance and corruption. Closely tied to Theodore
-  Roosevelt’s vision of…\n\nListed by Smithsonian Institution\n\nhttps:
- //www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D206829802
-LOCATION:This online program is presented on Zoom.
-URL:https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D20682980
- 2
-CATEGORIES:Smithsonian Institution,Virtual,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:0893f68faaf80d89@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20261202T220000Z
 DTEND:20261202T230000Z
 SUMMARY:Theodore Roosevelt and American Empire Tour
@@ -86,7 +52,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:39b8e81eaa0660d7@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20261210T230000Z
 DTEND:20261211T030000Z
 SUMMARY:Elkhorn Evenings
@@ -104,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:31ad179101be5590@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20261217T230000Z
 DTEND:20261218T030000Z
 SUMMARY:Elkhorn Evenings
@@ -122,7 +88,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eaff044a89f80ff0@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20261218T010000Z
 DTEND:20261218T020000Z
 SUMMARY:Visit with Santa Claus
@@ -140,7 +106,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2d912fbcca474663@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20261219T200000Z
 DTEND:20261219T210000Z
 SUMMARY:Visit with Santa Claus
@@ -158,7 +124,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:160942b1b108910d@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas Day!
@@ -172,7 +138,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f7d2ef1c9099aa8d@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20270124T150000Z
 DTEND:20270124T170000Z
 SUMMARY:Butchery Workshop
@@ -191,7 +157,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1f2d12fe3d2a61c7@trevents.labs.trlibrary.com
-DTSTAMP:20261130T102350Z
+DTSTAMP:20261201T102842Z
 DTSTART:20270604T120000Z
 DTEND:20270614T210000Z
 SUMMARY:Theodore Roosevelt Association Strenuous Life Adventure Africa Expe
