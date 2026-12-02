@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01T10:28:42+00:00",
+ "generated": "2026-12-02T10:28:57+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
- "count": 12,
+ "count": 17,
  "events": [
   {
    "source": "trpl",
@@ -62,8 +62,108 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "trsite",
+   "source_event_id": "christmas-the-carriage-house",
+   "title": "Christmas @ the Carriage House",
+   "start": "2026-12-01T10:00:00-05:00",
+   "end": "2026-12-31T12:00:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.trsite.org/events/christmas-the-carriage-house",
+   "description": "“Christmas at the Carriage House” re-imagines the TR Site’s holiday celebrations, while continuing our long-term partnership with the 8th District Federated Garden Clubs of NYS.\n\nMembers from nine (9) different Western New York garden clubs have brought their decorating talents to the TR Site’s Carriage House, and it looks amazing! Inspired by this year’s #America250 celebrations and the 125th anniversary of TR’s inauguration, the decorating theme is “A Star-Spangled Christmas” and the garden clubs found the perfect balance between patriotic and holiday sparkle.\n\nWe’re also delighted to renew our partnership with Wegmans, who is sponsoring this year’s event.\n\nThe museum store will be fully stocked during “Christmas at the Carriage House”. As usual, we will have an array of unique gifts items that will help you cross off those hard-to-buy for folks on your holiday list. Or, check out our online bookstore!\n\nAs always, all admission fees & purchases support the TR Site’s educational & cultural mission.\n\nPerhaps you’re looking for a one-of-a-kind venue for a holiday gathering? Consider the TR Site. With convenient, off-street parking, universal access, and the wonderful decorations from the 8th District Garden Clubs, we are an ideal venue for holiday celebrations, rehearsal dinners, business meetings, and other small events.",
+   "image": "https://www.trsite.org/app/uploads/2025/11/2026C@TCH_WebEvent.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "No charge to browse in the bookstore. Otherwise, standard admission applies.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": null,
+   "venue": {
+    "name": "Theodore Roosevelt Inaugural Site",
+    "address": "641 Delaware Ave",
+    "city": "Buffalo",
+    "region": "NY",
+    "postal_code": "14202",
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Theodore Roosevelt Inaugural Site",
+   "kind": "event",
+   "categories": [],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "764666c017d7",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "date_text": "December 1, 10:00 am - December 31, 12:00 pm"
+   },
+   "id": "97993ad884d5a016",
+   "summary": "“Christmas at the Carriage House” re-imagines the TR Site’s holiday celebrations, while continuing our long-term partnership with the 8th District Federated Garden Clubs of NYS. Members from nine (9) different Western…",
+   "source_name": "Theodore Roosevelt Inaugural Site",
+   "also_listed": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Buffalo, NY"
+  },
+  {
+   "source": "trsite",
+   "source_event_id": "december-state-of-the-month",
+   "title": "December State-of-the-Month",
+   "start": "2026-12-01T10:00:00-05:00",
+   "end": "2026-12-31T12:00:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.trsite.org/events/december-state-of-the-month",
+   "description": "Each month, we (randomly) choose one state, and in-person visitors from that state will receive a special 10% discount on all bookstore purchases.\n\nDecember’s State-of-the-Month is . . .\n\nMICHIGAN!",
+   "image": "https://www.trsite.org/app/uploads/2026/10/2026.12_StateOfTheMo_Website.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": null,
+   "venue": {
+    "name": "Theodore Roosevelt Inaugural Site",
+    "address": "641 Delaware Ave",
+    "city": "Buffalo",
+    "region": "NY",
+    "postal_code": "14202",
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Theodore Roosevelt Inaugural Site",
+   "kind": "event",
+   "categories": [],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "14734a5a59b8",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "date_text": "December 1, 10:00 am - December 31, 12:00 pm"
+   },
+   "id": "1bbe5f2b52c23d2b",
+   "summary": "Each month, we (randomly) choose one state, and in-person visitors from that state will receive a special 10% discount on all bookstore purchases. December’s State-of-the-Month is . . . MICHIGAN!",
+   "source_name": "Theodore Roosevelt Inaugural Site",
+   "also_listed": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Buffalo, NY"
   },
   {
    "source": "nps",
@@ -117,9 +217,9 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "New York, NY",
-   "occurrences": 344
+   "occurrences": 348
   },
   {
    "source": "trpl",
@@ -173,9 +273,9 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
-   "occurrences": 91
+   "occurrences": 92
   },
   {
    "source": "trpl",
@@ -229,7 +329,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND"
   },
   {
@@ -284,9 +384,119 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "occurrences": 10
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-storytelling",
+   "title": "Cowboy Christmas: Storytelling",
+   "start": "2026-12-04T16:30:00-07:00",
+   "end": "2026-12-04T18:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-storytelling",
+   "description": "Settle in for a festive story time at the Theodore Roosevelt Presidential Library Field Office! Kids of all ages are welcome to listen to a variety of Christmas and winter-themed stories, from cozy snowy-day tales to classic holiday favorites",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-storytelling",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "46f349dab895",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor"
+   },
+   "id": "951071b5fef900cf",
+   "summary": "Settle in for a festive story time at the Theodore Roosevelt Presidential Library Field Office! Kids of all ages are welcome to listen to a variety of Christmas and winter-themed stories, from cozy snowy-day tales to…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Medora, ND"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-eats-streets-and-ornament-decorating",
+   "title": "Cowboy Christmas: Eats on the Streets and Ornament Decorating",
+   "start": "2026-12-05T11:00:00-07:00",
+   "end": "2026-12-05T13:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "description": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the tree. Eats on the Streets offerings will have something delicious to enjoy while you craft.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-eats-streets-and-ornament-decorating",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "59992f1a71b1",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor"
+   },
+   "id": "69d26c51eea51e71",
+   "summary": "Stop by the Theodore Roosevelt Presidential Library Field Office for a day of holiday crafting and good food. Supplies will be on hand to decorate ornaments, so everyone can get creative and take home a keepsake for the…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Medora, ND"
   },
   {
    "source": "trpl",
@@ -340,9 +550,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "occurrences": 10
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "cowboy-christmas-sugar-cookie-decorating",
+   "title": "Cowboy Christmas: Sugar Cookie Decorating",
+   "start": "2026-12-06T10:00:00-07:00",
+   "end": "2026-12-06T12:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+   "description": "Start at the Theodore Roosevelt Presidential Library Field Office to pick up a candy cane and a family-friendly scavenger hunt, then explore the charming town of Medora as you search for each clue.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/Field_Office_decorated_for_Christmas_cleaned.jpg.webp?h=5959c02e",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/special-event/cowboy-christmas-sugar-cookie-decorating",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "event",
+   "categories": [
+    "Special Event"
+   ],
+   "audiences": [
+    "Family"
+   ],
+   "recurring": false,
+   "series_id": "6d6c3c405bb7",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Not accessible for all",
+   "extra": {
+    "room": "350 3rd Ave, Medora, ND 58645",
+    "setting": "Indoor & Outdoor"
+   },
+   "id": "385aa27c9dd89fe7",
+   "summary": "Start at the Theodore Roosevelt Presidential Library Field Office to pick up a candy cane and a family-friendly scavenger hunt, then explore the charming town of Medora as you search for each clue.",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "region_label": "Medora, ND"
   },
   {
    "source": "trpl",
@@ -396,7 +661,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "occurrences": 2
   },
@@ -452,7 +717,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "occurrences": 4
   },
@@ -508,7 +773,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND",
    "occurrences": 2
   },
@@ -559,7 +824,7 @@
    "source_name": "Friends of Sagamore Hill",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -614,7 +879,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "Medora, ND"
   },
   {
@@ -666,7 +931,7 @@
    "source_name": "Theodore Roosevelt Association",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "region_label": "National"
   }
  ]
