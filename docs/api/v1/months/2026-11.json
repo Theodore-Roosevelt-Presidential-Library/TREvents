@@ -1,0 +1,60 @@
+{
+ "generated": "2026-12-05T10:27:56+00:00",
+ "site": "https://trevents.labs.trlibrary.com",
+ "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
+ "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
+ "month": "2026-11",
+ "count": 1,
+ "events": [
+  {
+   "source": "trsite",
+   "source_event_id": "giving-tree",
+   "title": "Giving TRee",
+   "start": "2026-11-22",
+   "end": "2026-12-31",
+   "all_day": true,
+   "timezone": "America/New_York",
+   "url": "https://www.trsite.org/events/giving-tree",
+   "description": "Inspired by Theodore Roosevelt’s legacy of civic engagement and helping the less fortunate, the TRSite is collecting donations on behalf of the Homeless Alliance of Western New York, a local organization that makes a positive difference in the lives of our neighbors in need.\n\nWISH LIST ITEMS:\n\nSocks\n\nGloves\n\nScarves\n\nHats\n\n*Both new & gently-used items are appreciated.\n\nTo participate in our Giving TRee, please drop off your donations at the TR Site before noon on Thursday, December 31st, 2026.",
+   "image": "https://www.trsite.org/app/uploads/2026/12/2026-Giving-TRee_WebsiteEvent.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "unknown",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": null,
+   "registration_url": null,
+   "venue": {
+    "name": "Theodore Roosevelt Inaugural Site",
+    "address": "641 Delaware Ave",
+    "city": "Buffalo",
+    "region": "NY",
+    "postal_code": "14202",
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Theodore Roosevelt Inaugural Site",
+   "kind": "event",
+   "categories": [],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "f2c6b65f4e91",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "date_text": "November 22, 12:00 am - December 31, 12:00 pm"
+   },
+   "id": "034b65f8a9cb7150",
+   "summary": "Inspired by Theodore Roosevelt’s legacy of civic engagement and helping the less fortunate, the TRSite is collecting donations on behalf of the Homeless Alliance of Western New York, a local organization that makes a…",
+   "source_name": "Theodore Roosevelt Inaugural Site",
+   "also_listed": [],
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "region_label": "Buffalo, NY"
+  }
+ ]
+}
