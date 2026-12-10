@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-09T10:28:48+00:00",
+ "generated": "2026-12-10T10:26:10+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
- "count": 16,
+ "count": 17,
  "events": [
   {
    "source": "trpl",
@@ -15,7 +15,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/daily-activity/room-sixty-years-front-lines-history",
    "description": "Roosevelt understood the camera before most politicians did. He posed in buckskin in the Badlands, stood with John Muir at Yosemite, and left behind one of the most photographed lives of his century. David Hume Kennerly has spent sixty years doing the other half of that job — from the Vietnam battlefields that earned him the Pulitzer, to the Ford White House, to nearly every administration since. The special exhibition, drawn from his book In the Room, opens at the Library in October.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-08/exec-d0b86a27-12d7-4f9a-99e5-048668f00e3c.png.webp?h=fa6f1cf3",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-08/exec-d0b86a27-12d7-4f9a-99e5-048668f00e3c.png.webp?h=fa6f1cf3&itok=6cib7M09",
    "attendance": "in_person",
    "online_url": null,
    "cost": "paid",
@@ -62,7 +62,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND"
   },
   {
@@ -112,7 +112,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Buffalo, NY"
   },
   {
@@ -162,7 +162,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Buffalo, NY"
   },
   {
@@ -212,7 +212,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Buffalo, NY"
   },
   {
@@ -262,15 +262,15 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Buffalo, NY"
   },
   {
    "source": "nps",
    "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
    "title": "House Tour",
-   "start": "2026-12-09T11:00:00-05:00",
-   "end": "2026-12-09T11:45:00-05:00",
+   "start": "2026-12-10T11:00:00-05:00",
+   "end": "2026-12-10T11:45:00-05:00",
    "all_day": false,
    "timezone": "America/New_York",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
@@ -312,12 +312,12 @@
     "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
     "contact": "thrb_info@nps.gov"
    },
-   "id": "f9036b7c1199300f",
+   "id": "5cf6d50fc7d1efe4",
    "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "New York, NY",
    "occurrences": 348
   },
@@ -325,13 +325,13 @@
    "source": "trpl",
    "source_event_id": "free-final-hour",
    "title": "Free Final Hour",
-   "start": "2026-12-09T15:00:00-07:00",
-   "end": "2026-12-09T16:00:00-07:00",
+   "start": "2026-12-10T15:00:00-07:00",
+   "end": "2026-12-10T16:00:00-07:00",
    "all_day": false,
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
    "description": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-06/TRPL-MainGuest_Threefold-004.jpg.webp?h=2b7c700d",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-06/TRPL-MainGuest_Threefold-004.jpg.webp?h=2b7c700d&itok=Djn5AJa8",
    "attendance": "in_person",
    "online_url": null,
    "cost": "free",
@@ -368,69 +368,14 @@
     "room": "Accessibility",
     "setting": "Indoor"
    },
-   "id": "f5ca7c9a873972ef",
+   "id": "31e45087e51d813a",
    "summary": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND",
-   "occurrences": 93
-  },
-  {
-   "source": "trpl",
-   "source_event_id": "theodore-roosevelt-and-american-empire-tour",
-   "title": "Theodore Roosevelt and American Empire Tour",
-   "start": "2026-12-09T15:00:00-07:00",
-   "end": "2026-12-09T16:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
-   "description": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-11/roosevelt_and_the_canal.jpg.webp?h=32751ef5",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": 0.0,
-   "price_max": 0.0,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "tour",
-   "categories": [
-    "Specialty Tour"
-   ],
-   "audiences": [
-    "All Ages"
-   ],
-   "recurring": false,
-   "series_id": "1b43374f83cb",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Accessible for all",
-   "extra": {
-    "room": "West Lobby",
-    "setting": "Indoor"
-   },
-   "id": "25380c7820d3a801",
-   "summary": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
-   "source_name": "Theodore Roosevelt Presidential Library",
-   "also_listed": [],
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
-   "region_label": "Medora, ND"
+   "occurrences": 95
   },
   {
    "source": "trpl",
@@ -442,7 +387,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/special-event/elkhorn-evenings",
    "description": "On two Thursdays in December, the Theodore Roosevelt Presidential Library stays open after hours. At the Branding Market, participants choose a wood or leather item and watch it branded on the spot, or try the branding iron themselves. Items range from small keepsakes to larger gifts. At the Salt+Scoria counter, participants can build their own charcuterie board from local goods and take it home or enjoy it there. The exhibits stay open throughout the evening.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/20251111-TRPL-Nov-2025-02681-HDR-Edit-Adobe-RGB.jpg.webp?h=9102fb54",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/20251111-TRPL-Nov-2025-02681-HDR-Edit-Adobe-RGB.jpg.webp?h=9102fb54&itok=86DeB6vk",
    "attendance": "in_person",
    "online_url": null,
    "cost": "unknown",
@@ -484,7 +429,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND",
    "occurrences": 2
   },
@@ -498,7 +443,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
    "description": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and architecture shaped by the surrounding landscape.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Snohetta-TRPL-4-Lobby-CopyrightPlomp-FINAL_0.jpg.webp?h=7ae0bea3",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Snohetta-TRPL-4-Lobby-CopyrightPlomp-FINAL_0.jpg.webp?h=7ae0bea3&itok=Gkbz6Wu3",
    "attendance": "in_person",
    "online_url": null,
    "cost": "paid",
@@ -540,7 +485,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND",
    "occurrences": 8
   },
@@ -554,7 +499,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
    "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
    "attendance": "in_person",
    "online_url": null,
    "cost": "paid",
@@ -596,7 +541,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND",
    "occurrences": 7
   },
@@ -610,7 +555,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/daily-activity/family-crafting-time",
    "description": "Families are invited to the Hunter Classroom for drop-in holiday crafting with natural materials. Projects may include salt dough ornaments, popcorn and cranberry garland, and dried orange strings, all made to take home for your own tree. Stay for one craft or the whole morning.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/20260703-TRPL-GO-03519-sRGB.jpg.webp?h=fca28d8e",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/20260703-TRPL-GO-03519-sRGB.jpg.webp?h=fca28d8e&itok=SPmWGPUn",
    "attendance": "in_person",
    "online_url": null,
    "cost": "paid",
@@ -652,9 +597,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND",
    "occurrences": 4
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "theodore-roosevelt-and-american-empire-tour",
+   "title": "Theodore Roosevelt and American Empire Tour",
+   "start": "2026-12-16T15:00:00-07:00",
+   "end": "2026-12-16T16:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
+   "description": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-11/roosevelt_and_the_canal.jpg.webp?h=32751ef5&itok=rfSf4npc",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": null,
+   "price_min": 0.0,
+   "price_max": 0.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": false,
+   "series_id": "1b43374f83cb",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "West Lobby",
+    "setting": "Indoor"
+   },
+   "id": "30400bcd7fff65bb",
+   "summary": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "region_label": "Medora, ND"
   },
   {
    "source": "trpl",
@@ -666,7 +666,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/special-event/visit-santa-claus",
    "description": "Santa Claus makes two stops at the Theodore Roosevelt Presidential Library this season. Evening visitors can catch him during Elkhorn Evenings on December 17, and daytime visitors can find him on December 19. Bring a list and a camera.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/Media--1-.jpg.webp?h=d3dbd649",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/Media--1-.jpg.webp?h=d3dbd649&itok=9dErN93d",
    "attendance": "in_person",
    "online_url": null,
    "cost": "unknown",
@@ -708,7 +708,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND",
    "occurrences": 2
   },
@@ -759,8 +759,63 @@
    "source_name": "Friends of Sagamore Hill",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Oyster Bay, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "decision-time-tour",
+   "title": "Decision Time Tour",
+   "start": "2027-01-06T14:00:00-07:00",
+   "end": "2027-01-06T15:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/decision-time-tour",
+   "description": "Every decision a president makes abroad is a trade. This 60-minute guided tour of the Theodore Roosevelt Presidential Library looks at three of Roosevelt's biggest choices: making Britain a partner instead of a rival, stepping into Panama's revolution to build a canal, and sending the Great White Fleet around the world.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-12/TR-at-desk.jpg.webp?h=5c19c6fa&itok=aEo34CWr",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": null,
+   "price_min": 0.0,
+   "price_max": 0.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/decision-time-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "Adults"
+   ],
+   "recurring": false,
+   "series_id": "c48bba2e9914",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "West Lobby",
+    "setting": "Indoor"
+   },
+   "id": "f8dd31545e4ecd3e",
+   "summary": "Every decision a president makes abroad is a trade. This 60-minute guided tour of the Theodore Roosevelt Presidential Library looks at three of Roosevelt's biggest choices: making Britain a partner instead of a rival…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "region_label": "Medora, ND"
   },
   {
    "source": "trpl",
@@ -772,7 +827,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/special-event/butchery-workshop",
    "description": "SOLD OUT | Looking for a gift for the person who already owns every kitchen gadget? Consider a butchery workshop. In this hands-on class, participants learn to break down locally raised beef and take home what they cut.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/Theodore-Roosevelt-Presidential-Library-089.jpg.webp?h=bc8a00ed",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/Theodore-Roosevelt-Presidential-Library-089.jpg.webp?h=bc8a00ed&itok=KYAT0p-q",
    "attendance": "in_person",
    "online_url": null,
    "cost": "paid",
@@ -814,7 +869,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND"
   },
   {
@@ -866,7 +921,7 @@
    "source_name": "Theodore Roosevelt Association",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "National"
   }
  ]

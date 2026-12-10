@@ -11,7 +11,7 @@ X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://trevents.labs.trlibrary.com/ics/free.ics
 BEGIN:VEVENT
 UID:97993ad884d5a016@trevents.labs.trlibrary.com
-DTSTAMP:20261209T102848Z
+DTSTAMP:20261210T102610Z
 DTSTART:20261201T150000Z
 DTEND:20261231T170000Z
 SUMMARY:Christmas @ the Carriage House
@@ -29,10 +29,10 @@ CATEGORIES:Theodore Roosevelt Inaugural Site,In person,Free,Event
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:25380c7820d3a801@trevents.labs.trlibrary.com
-DTSTAMP:20261209T102848Z
-DTSTART:20261209T220000Z
-DTEND:20261209T230000Z
+UID:30400bcd7fff65bb@trevents.labs.trlibrary.com
+DTSTAMP:20261210T102610Z
+DTSTART:20261216T220000Z
+DTEND:20261216T230000Z
 SUMMARY:Theodore Roosevelt and American Empire Tour
 DESCRIPTION:In person · Free\n\nA 60-minute guided tour of how Theodore Ro
  osevelt’s beliefs about earning one’s place shaped America’s rise as
@@ -43,6 +43,25 @@ LOCATION:Theodore Roosevelt Presidential Library\, 3410 Chateau Rd\, Medora
  \, ND
 URL:https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-an
  d-american-empire-tour
+GEO:46.9167713;-103.5486042
+CATEGORIES:Theodore Roosevelt Presidential Library,In person,Free,Tour
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f8dd31545e4ecd3e@trevents.labs.trlibrary.com
+DTSTAMP:20261210T102610Z
+DTSTART:20270106T210000Z
+DTEND:20270106T220000Z
+SUMMARY:Decision Time Tour
+DESCRIPTION:In person · Free\n\nEvery decision a president makes abroad is
+  a trade. This 60-minute guided tour of the Theodore Roosevelt Presidentia
+ l Library looks at three of Roosevelt's biggest choices: making Britain a 
+ partner instead of a rival…\n\nListed by Theodore Roosevelt Presidential
+  Library\n\nhttps://www.trlibrary.com/calendar/specialty-tour/decision-tim
+ e-tour
+LOCATION:Theodore Roosevelt Presidential Library\, 3410 Chateau Rd\, Medora
+ \, ND
+URL:https://www.trlibrary.com/calendar/specialty-tour/decision-time-tour
 GEO:46.9167713;-103.5486042
 CATEGORIES:Theodore Roosevelt Presidential Library,In person,Free,Tour
 STATUS:CONFIRMED

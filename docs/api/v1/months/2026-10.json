@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:28:48+00:00",
+ "generated": "2026-12-10T10:26:10+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
@@ -16,7 +16,7 @@
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/daily-activity/room-sixty-years-front-lines-history",
    "description": "Roosevelt understood the camera before most politicians did. He posed in buckskin in the Badlands, stood with John Muir at Yosemite, and left behind one of the most photographed lives of his century. David Hume Kennerly has spent sixty years doing the other half of that job — from the Vietnam battlefields that earned him the Pulitzer, to the Ford White House, to nearly every administration since. The special exhibition, drawn from his book In the Room, opens at the Library in October.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-08/exec-d0b86a27-12d7-4f9a-99e5-048668f00e3c.png.webp?h=fa6f1cf3",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-08/exec-d0b86a27-12d7-4f9a-99e5-048668f00e3c.png.webp?h=fa6f1cf3&itok=6cib7M09",
    "attendance": "in_person",
    "online_url": null,
    "cost": "paid",
@@ -63,7 +63,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "region_label": "Medora, ND"
   }
  ]
