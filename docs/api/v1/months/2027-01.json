@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-16T10:22:19+00:00",
+ "generated": "2026-12-17T10:23:03+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
  "month": "2027-01",
- "count": 119,
+ "count": 129,
  "events": [
   {
    "source": "nps",
@@ -58,7 +58,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -113,7 +113,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -168,7 +168,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -223,7 +223,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -278,7 +278,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -333,7 +333,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -388,8 +388,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-02T10:30:00-05:00",
+   "end": "2027-01-02T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "40165b61fd344c3e",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -443,7 +499,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -498,7 +554,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -553,7 +609,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -608,7 +664,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -663,8 +719,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-03T10:30:00-05:00",
+   "end": "2027-01-03T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "cd22b2b10d5a792b",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -718,7 +830,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -773,7 +885,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -828,7 +940,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -883,7 +995,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -938,7 +1050,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -993,7 +1105,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1048,7 +1160,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1103,7 +1215,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1158,7 +1270,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -1213,7 +1325,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1268,7 +1380,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -1323,7 +1435,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1378,7 +1490,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1433,7 +1545,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1488,7 +1600,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1543,7 +1655,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -1598,7 +1710,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1653,7 +1765,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1708,7 +1820,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1763,7 +1875,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1818,8 +1930,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-09T10:30:00-05:00",
+   "end": "2027-01-09T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "afca378bdb7be510",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -1873,7 +2041,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1928,7 +2096,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1983,7 +2151,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2038,7 +2206,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2093,8 +2261,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-10T10:30:00-05:00",
+   "end": "2027-01-10T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "02e575563ee7b2a3",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -2148,7 +2372,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2203,7 +2427,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2258,7 +2482,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2313,7 +2537,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2368,7 +2592,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -2423,7 +2647,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2478,7 +2702,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2533,7 +2757,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2588,7 +2812,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2643,7 +2867,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -2698,7 +2922,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2753,7 +2977,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2808,7 +3032,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2863,7 +3087,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2918,7 +3142,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -2973,7 +3197,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3028,7 +3252,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3083,7 +3307,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3138,7 +3362,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3193,8 +3417,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-16T10:30:00-05:00",
+   "end": "2027-01-16T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "f1496c796eac6208",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -3248,7 +3528,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3303,7 +3583,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3358,7 +3638,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3413,7 +3693,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3468,8 +3748,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-17T10:30:00-05:00",
+   "end": "2027-01-17T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "081345ac7c362e34",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -3523,7 +3859,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3578,7 +3914,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3633,7 +3969,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3688,7 +4024,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3743,7 +4079,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -3798,7 +4134,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3853,7 +4189,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3908,7 +4244,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3963,7 +4299,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4018,7 +4354,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -4073,7 +4409,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4128,7 +4464,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4183,7 +4519,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4238,7 +4574,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4293,7 +4629,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -4348,7 +4684,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4403,7 +4739,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4458,7 +4794,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4513,7 +4849,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4568,8 +4904,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-23T10:30:00-05:00",
+   "end": "2027-01-23T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "10e6f8eb3c33628b",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -4623,7 +5015,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4678,7 +5070,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4733,7 +5125,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4788,7 +5180,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4843,7 +5235,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -4898,8 +5290,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-24T10:30:00-05:00",
+   "end": "2027-01-24T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "ddc4b2c0b00d6727",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -4953,7 +5401,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5008,7 +5456,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5063,7 +5511,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5118,7 +5566,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5173,7 +5621,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -5228,7 +5676,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5283,7 +5731,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5338,7 +5786,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5393,7 +5841,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5448,7 +5896,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -5503,7 +5951,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5558,7 +6006,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5613,7 +6061,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5668,7 +6116,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5723,7 +6171,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   },
   {
@@ -5778,7 +6226,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5833,7 +6281,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5888,7 +6336,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5943,7 +6391,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5998,8 +6446,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-30T10:30:00-05:00",
+   "end": "2027-01-30T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "039fa902151a79de",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -6053,7 +6557,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6108,7 +6612,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6163,7 +6667,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6218,7 +6722,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6273,8 +6777,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-31T10:30:00-05:00",
+   "end": "2027-01-31T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "749f21eb9bae5c4f",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -6328,7 +6888,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6383,7 +6943,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6438,7 +6998,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6493,7 +7053,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6548,7 +7108,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Medora, ND"
   }
  ]

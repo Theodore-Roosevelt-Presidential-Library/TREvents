@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:22:19+00:00",
+ "generated": "2026-12-17T10:23:03+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
@@ -11,234 +11,14 @@
   "type": "core",
   "region": "NY, DC, ND",
   "ok": true,
-  "count": 360,
+  "count": 374,
   "error": null,
-  "last_success": "2026-12-16",
-  "checked": "2026-12-16T10:21:27+00:00",
-  "seconds": 0.9
+  "last_success": "2026-12-17",
+  "checked": "2026-12-17T10:21:41+00:00",
+  "seconds": 1.1
  },
- "count": 355,
+ "count": 369,
  "events": [
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2026-12-16T11:00:00-05:00",
-   "end": "2026-12-16T11:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "504a955cb04ef96a",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
-   "region_label": "New York, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2026-12-16T12:00:00-05:00",
-   "end": "2026-12-16T12:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "a0d66133dba50f4b",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
-   "region_label": "New York, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2026-12-16T14:00:00-05:00",
-   "end": "2026-12-16T14:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "4f6c81c95074dbe6",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
-   "region_label": "New York, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2026-12-16T15:00:00-05:00",
-   "end": "2026-12-16T15:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "09026b5fb47ed3b1",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
-   "region_label": "New York, NY"
-  },
   {
    "source": "nps",
    "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
@@ -291,7 +71,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -346,7 +126,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -401,7 +181,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -456,7 +236,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -511,7 +291,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -566,7 +346,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -621,7 +401,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -676,8 +456,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F74E6B30-C0E1-3202-5599292816FFD616",
+   "title": "Guided Grounds Tour",
+   "start": "2026-12-19T10:30:00-05:00",
+   "end": "2026-12-19T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F74E6B30-C0E1-3202-5599292816FFD616",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "2ca96aec1183",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "a7f2cd038d2d37f9",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -731,7 +567,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -786,7 +622,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -841,7 +677,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -896,8 +732,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F74E6B30-C0E1-3202-5599292816FFD616",
+   "title": "Guided Grounds Tour",
+   "start": "2026-12-20T10:30:00-05:00",
+   "end": "2026-12-20T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F74E6B30-C0E1-3202-5599292816FFD616",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "2ca96aec1183",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "ec699941084642eb",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -951,7 +843,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1006,7 +898,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1061,7 +953,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1116,7 +1008,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1171,7 +1063,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1226,7 +1118,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1281,7 +1173,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1336,7 +1228,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1391,7 +1283,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -1446,7 +1338,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -1501,7 +1393,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1556,7 +1448,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1611,7 +1503,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1666,7 +1558,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1721,7 +1613,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -1776,7 +1668,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1831,7 +1723,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1886,7 +1778,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -1941,8 +1833,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F74E6B30-C0E1-3202-5599292816FFD616",
+   "title": "Guided Grounds Tour",
+   "start": "2026-12-26T10:30:00-05:00",
+   "end": "2026-12-26T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F74E6B30-C0E1-3202-5599292816FFD616",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "2ca96aec1183",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "3f41abe17b8469be",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -1996,7 +1944,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2051,7 +1999,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2106,7 +2054,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2161,8 +2109,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F74E6B30-C0E1-3202-5599292816FFD616",
+   "title": "Guided Grounds Tour",
+   "start": "2026-12-27T10:30:00-05:00",
+   "end": "2026-12-27T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F74E6B30-C0E1-3202-5599292816FFD616",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "2ca96aec1183",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "595449afaaf12628",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -2216,7 +2220,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2271,7 +2275,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2326,7 +2330,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2381,7 +2385,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2436,7 +2440,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2491,7 +2495,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2546,7 +2550,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2601,7 +2605,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2656,7 +2660,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -2711,7 +2715,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -2766,7 +2770,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2821,7 +2825,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2876,7 +2880,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2931,7 +2935,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -2986,7 +2990,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -3041,7 +3045,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "Buffalo, NY"
   },
   {
@@ -3096,7 +3100,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3151,7 +3155,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3206,7 +3210,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3261,8 +3265,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-02T10:30:00-05:00",
+   "end": "2027-01-02T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "40165b61fd344c3e",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -3316,7 +3376,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3371,7 +3431,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3426,7 +3486,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3481,8 +3541,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-03T10:30:00-05:00",
+   "end": "2027-01-03T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "cd22b2b10d5a792b",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -3536,7 +3652,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3591,7 +3707,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3646,7 +3762,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3701,7 +3817,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3756,7 +3872,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3811,7 +3927,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3866,7 +3982,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3921,7 +4037,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -3976,7 +4092,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4031,7 +4147,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4086,7 +4202,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4141,7 +4257,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4196,7 +4312,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4251,7 +4367,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4306,7 +4422,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4361,8 +4477,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-09T10:30:00-05:00",
+   "end": "2027-01-09T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "afca378bdb7be510",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -4416,7 +4588,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4471,7 +4643,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4526,7 +4698,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4581,8 +4753,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-10T10:30:00-05:00",
+   "end": "2027-01-10T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "02e575563ee7b2a3",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -4636,7 +4864,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4691,7 +4919,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4746,7 +4974,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4801,7 +5029,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4856,7 +5084,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4911,7 +5139,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -4966,7 +5194,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5021,7 +5249,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5076,7 +5304,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5131,7 +5359,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5186,7 +5414,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5241,7 +5469,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5296,7 +5524,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5351,7 +5579,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5406,7 +5634,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5461,8 +5689,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-16T10:30:00-05:00",
+   "end": "2027-01-16T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "f1496c796eac6208",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -5516,7 +5800,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5571,7 +5855,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5626,7 +5910,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5681,8 +5965,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-17T10:30:00-05:00",
+   "end": "2027-01-17T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "081345ac7c362e34",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -5736,7 +6076,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5791,7 +6131,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5846,7 +6186,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5901,7 +6241,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -5956,7 +6296,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6011,7 +6351,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6066,7 +6406,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6121,7 +6461,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6176,7 +6516,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6231,7 +6571,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6286,7 +6626,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6341,7 +6681,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6396,7 +6736,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6451,7 +6791,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6506,7 +6846,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6561,8 +6901,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-23T10:30:00-05:00",
+   "end": "2027-01-23T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "10e6f8eb3c33628b",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -6616,7 +7012,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6671,7 +7067,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6726,7 +7122,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6781,8 +7177,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-24T10:30:00-05:00",
+   "end": "2027-01-24T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "ddc4b2c0b00d6727",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -6836,7 +7288,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6891,7 +7343,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -6946,7 +7398,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7001,7 +7453,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7056,7 +7508,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7111,7 +7563,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7166,7 +7618,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7221,7 +7673,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7276,7 +7728,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7331,7 +7783,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7386,7 +7838,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7441,7 +7893,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7496,7 +7948,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7551,7 +8003,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7606,7 +8058,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7661,8 +8113,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-30T10:30:00-05:00",
+   "end": "2027-01-30T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "039fa902151a79de",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -7716,7 +8224,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7771,7 +8279,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7826,7 +8334,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7881,8 +8389,64 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "F820E841-914A-EA73-75B7E97B226E08F3",
+   "title": "Guided Grounds Tour",
+   "start": "2027-01-31T10:30:00-05:00",
+   "end": "2027-01-31T11:15:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F820E841-914A-EA73-75B7E97B226E08F3",
+   "description": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops at important buildings and places on the Roosevelt property. This walk will take place outside, please dress accordingly and bring water.",
+   "image": "https://www.nps.gov/common/uploads/event_calendar/AAE66336-D503-5B7C-31D04EDC533E630D.png",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "This is a free guided walk of the Sagamore Hill grounds.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": false,
+   "registration_url": null,
+   "venue": {
+    "name": "Sagamore Hill National Historic Site",
+    "address": "Meet at the picnic area by the parking lot.",
+    "city": "Oyster Bay",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Sagamore Hill National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour",
+    "Walk"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "7d1c7a633697",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "sahi",
+    "nps_category": "Regular Event",
+    "reservation_info": "No reservation is required.",
+    "contact": "SAHI_Information@nps.gov"
+   },
+   "id": "749f21eb9bae5c4f",
+   "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
@@ -7936,7 +8500,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -7991,7 +8555,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8046,7 +8610,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8101,7 +8665,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8156,7 +8720,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8211,7 +8775,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8266,7 +8830,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8321,7 +8885,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8376,7 +8940,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8431,7 +8995,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8486,7 +9050,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8541,7 +9105,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8596,7 +9160,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8651,7 +9215,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8706,7 +9270,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8761,7 +9325,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8816,7 +9380,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8871,7 +9435,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8926,7 +9490,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -8981,7 +9545,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9036,7 +9600,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9091,7 +9655,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9146,7 +9710,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9201,7 +9765,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9256,7 +9820,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9311,7 +9875,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9366,7 +9930,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9421,7 +9985,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9476,7 +10040,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9531,7 +10095,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9586,7 +10150,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9641,7 +10205,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9696,7 +10260,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9751,7 +10315,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9806,7 +10370,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9861,7 +10425,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9916,7 +10480,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -9971,7 +10535,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10026,7 +10590,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10081,7 +10645,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10136,7 +10700,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10191,7 +10755,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10246,7 +10810,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10301,7 +10865,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10356,7 +10920,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10411,7 +10975,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10466,7 +11030,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10521,7 +11085,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10576,7 +11140,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10631,7 +11195,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10686,7 +11250,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10741,7 +11305,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10796,7 +11360,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10851,7 +11415,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10906,7 +11470,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -10961,7 +11525,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11016,7 +11580,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11071,7 +11635,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11126,7 +11690,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11181,7 +11745,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11236,7 +11800,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11291,7 +11855,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11346,7 +11910,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11401,7 +11965,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11456,7 +12020,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11511,7 +12075,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11566,7 +12130,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11621,7 +12185,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11676,7 +12240,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11731,7 +12295,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11786,7 +12350,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11841,7 +12405,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11896,7 +12460,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -11951,7 +12515,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12006,7 +12570,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12061,7 +12625,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12116,7 +12680,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12171,7 +12735,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12226,7 +12790,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12281,7 +12845,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12336,7 +12900,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12391,7 +12955,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12446,7 +13010,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12501,7 +13065,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12556,7 +13120,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12611,7 +13175,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12666,7 +13230,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12721,7 +13285,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12776,7 +13340,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12831,7 +13395,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12886,7 +13450,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12941,7 +13505,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -12996,7 +13560,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13051,7 +13615,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13106,7 +13670,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13161,7 +13725,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13216,7 +13780,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13271,7 +13835,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13326,7 +13890,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13381,7 +13945,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13436,7 +14000,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13491,7 +14055,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13546,7 +14110,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13601,7 +14165,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13656,7 +14220,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13711,7 +14275,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13766,7 +14330,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13821,7 +14385,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13876,7 +14440,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13931,7 +14495,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -13986,7 +14550,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14041,7 +14605,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14096,7 +14660,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14151,7 +14715,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14206,7 +14770,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14261,7 +14825,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14316,7 +14880,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14371,7 +14935,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14426,7 +14990,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14481,7 +15045,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14536,7 +15100,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14591,7 +15155,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14646,7 +15210,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14701,7 +15265,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14756,7 +15320,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14811,7 +15375,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14866,7 +15430,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14921,7 +15485,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -14976,7 +15540,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15031,7 +15595,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15086,7 +15650,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15141,7 +15705,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15196,7 +15760,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15251,7 +15815,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15306,7 +15870,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15361,7 +15925,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15416,7 +15980,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15471,7 +16035,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15526,7 +16090,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15581,7 +16145,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15636,7 +16200,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15691,7 +16255,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15746,7 +16310,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15801,7 +16365,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15856,7 +16420,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15911,7 +16475,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -15966,7 +16530,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16021,7 +16585,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16076,7 +16640,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16131,7 +16695,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16186,7 +16750,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16241,7 +16805,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16296,7 +16860,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16351,7 +16915,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16406,7 +16970,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16461,7 +17025,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16516,7 +17080,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16571,7 +17135,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16626,7 +17190,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16681,7 +17245,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16736,7 +17300,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16791,7 +17355,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16846,7 +17410,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16901,7 +17465,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -16956,7 +17520,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17011,7 +17575,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17066,7 +17630,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17121,7 +17685,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17176,7 +17740,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17231,7 +17795,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17286,7 +17850,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17341,7 +17905,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17396,7 +17960,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17451,7 +18015,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17506,7 +18070,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17561,7 +18125,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17616,7 +18180,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17671,7 +18235,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17726,7 +18290,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17781,7 +18345,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17836,7 +18400,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17891,7 +18455,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -17946,7 +18510,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18001,7 +18565,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18056,7 +18620,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18111,7 +18675,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18166,7 +18730,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18221,7 +18785,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18276,7 +18840,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18331,7 +18895,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18386,7 +18950,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18441,7 +19005,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18496,7 +19060,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18551,7 +19115,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18606,7 +19170,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18661,7 +19225,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18716,7 +19280,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18771,7 +19335,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18826,7 +19390,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18881,7 +19445,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18936,7 +19500,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -18991,7 +19555,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19046,7 +19610,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19101,7 +19665,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19156,7 +19720,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19211,7 +19775,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19266,7 +19830,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19321,7 +19885,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19376,7 +19940,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19431,7 +19995,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19486,7 +20050,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   },
   {
@@ -19541,7 +20105,227 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-04-16T11:00:00-04:00",
+   "end": "2027-04-16T11:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "f8b1695af3760b96",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-04-16T12:00:00-04:00",
+   "end": "2027-04-16T12:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "a32768a8a849f112",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-04-16T14:00:00-04:00",
+   "end": "2027-04-16T14:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "19ea38aa8883769c",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-04-16T15:00:00-04:00",
+   "end": "2027-04-16T15:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "7ca79a719cf66180",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "region_label": "New York, NY"
   }
  ]
