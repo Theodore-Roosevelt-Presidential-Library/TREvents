@@ -1,4 +1,56 @@
 {
- "fetched": "2026-12-18",
- "events": []
+ "fetched": "2026-12-19",
+ "events": [
+  {
+   "source": "smithsonian",
+   "source_event_id": "215754929",
+   "title": "Millionaires Row to Embassy Row: Architectural Ambition in Washington, D.C.’s Gilded Age",
+   "start": "2027-03-04T12:00:00-05:00",
+   "end": "2027-03-04T13:30:00-05:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215754929",
+   "description": "From opulent mansions to storied embassies, Massachusetts Avenue traces Washington’s transformation from a quiet capital to a showcase of Gilded Age ambition. In a three-part online series, Carolyn Muraskin of DC Design Tours explores the architects, tycoons, socialites, and tastemakers who shaped its legacy. Discover the homes of newspaper publisher Cissy Patterson, Hope Diamond owner Evalyn Walsh McLean, and Alice Roosevelt Longworth alongside artistic salons, diplomatic landmarks, and an architectural landscape that encompasses stately Neoclassical palaces, Beaux-Arts mansions, and whimsical Arts and Crafts gems.",
+   "image": "https://www.trumba.com/i/DgC1raFCe72tucCOD35N04dK.jpg",
+   "attendance": "virtual",
+   "online_url": "https://smithsonianassociates.org/ticketing/programs/millionaires-row-to-embassy-row?utm_source=SI-Trumba-Calendar&utm_medium=SIWeb&utm_campaign=2025FY-Trumba-SA-ev&utm_content=SA-Trumba-event&promo=276223",
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://smithsonianassociates.org/ticketing/programs/millionaires-row-to-embassy-row?utm_source=SI-Trumba-Calendar&utm_medium=SIWeb&utm_campaign=2025FY-Trumba-SA-ev&utm_content=SA-Trumba-event&promo=276223",
+   "venue": {
+    "name": null,
+    "address": "This online program is presented on Zoom.",
+    "city": null,
+    "region": null,
+    "postal_code": null,
+    "country": null,
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Smithsonian Associates",
+   "kind": "event",
+   "categories": [
+    "Workshops"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "5c51bfbca85d",
+   "status": "scheduled",
+   "relevance": "matched",
+   "matched_terms": [
+    "alice roosevelt",
+    "alice roosevelt longworth"
+   ],
+   "accessibility": null,
+   "extra": {
+    "related_exhibition": null
+   },
+   "id": "867be94dc5dcc74b",
+   "summary": "From opulent mansions to storied embassies, Massachusetts Avenue traces Washington’s transformation from a quiet capital to a showcase of Gilded Age ambition. In a three-part online series, Carolyn Muraskin of DC Design…",
+   "source_name": "Smithsonian Institution"
+  }
+ ]
 }

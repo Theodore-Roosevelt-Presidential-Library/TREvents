@@ -9,4 +9,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://trevents.labs.trlibrary.com/ics/virtual.ics
+BEGIN:VEVENT
+UID:867be94dc5dcc74b@trevents.labs.trlibrary.com
+DTSTAMP:20261219T102313Z
+DTSTART:20270304T170000Z
+DTEND:20270304T183000Z
+SUMMARY:Millionaires Row to Embassy Row: Architectural Ambition in Washingt
+ on\, D.C.’s Gilded Age
+DESCRIPTION:Virtual · Paid\n\nFrom opulent mansions to storied embassies\,
+  Massachusetts Avenue traces Washington’s transformation from a quiet ca
+ pital to a showcase of Gilded Age ambition. In a three-part online series\
+ , Carolyn Muraskin of DC Design…\n\nListed by Smithsonian Institution\n\
+ nhttps://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D215754929
+LOCATION:This online program is presented on Zoom.
+URL:https://www.si.edu/events?trumbaEmbed=view%3Devent%26eventid%3D21575492
+ 9
+CATEGORIES:Smithsonian Institution,Virtual,Paid,Event
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
