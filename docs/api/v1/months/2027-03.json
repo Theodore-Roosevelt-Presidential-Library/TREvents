@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T10:23:46+00:00",
+ "generated": "2026-12-24T10:22:40+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
  "month": "2027-03",
- "count": 111,
+ "count": 112,
  "events": [
   {
    "source": "trpl",
@@ -58,7 +58,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -113,7 +113,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -168,7 +168,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -223,7 +223,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -278,7 +278,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -333,7 +333,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -388,7 +388,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -443,7 +443,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -498,7 +498,7 @@
    "source_name": "Smithsonian Institution",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Washington, DC"
   },
   {
@@ -553,7 +553,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -608,7 +608,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -663,7 +663,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -718,7 +718,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -773,7 +773,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -828,7 +828,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -883,7 +883,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -938,7 +938,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -993,7 +993,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1048,7 +1048,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1103,7 +1103,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1158,7 +1158,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1213,7 +1213,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -1268,7 +1268,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1323,7 +1323,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1378,7 +1378,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1433,7 +1433,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1488,7 +1488,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -1543,7 +1543,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -1598,7 +1598,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1653,7 +1653,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1708,7 +1708,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1763,7 +1763,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1818,7 +1818,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -1873,7 +1873,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1928,7 +1928,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -1983,7 +1983,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2038,7 +2038,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2093,7 +2093,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -2148,7 +2148,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2203,7 +2203,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2258,7 +2258,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2313,7 +2313,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2368,7 +2368,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -2423,8 +2423,60 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "tra",
+   "source_event_id": "3176207",
+   "title": "Theodore Roosevelt Association Book Prize Luncheon",
+   "start": "2027-03-13T11:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.theodoreroosevelt.org/content.aspx?page_id=4002&club_id=991271&item_id=3176207",
+   "description": "J oin us on Saturday, March 13, 2027, for the Theodore Roosevelt Association Book Award Luncheon at The Explorers Club in New York City! Guests can enjoy an exclusive tour of The Explorers Club featuring fascinating Theodore Roosevelt artifacts, enjoy a delicious lunch, and sit in on engaging talks with the 2026 Book Prize Winners: Michael Patrick Cullinane, Kate Hannigan, Stacy Innerst. Stick around afterward for a book signing too! About the Winners 2026 Book Prize The Theodore Roosevelt Association Book Prize will be presented to Michael Patrick Cullinane for his book, Theodore Roosevelt and the Tennis Cabinet (Potomac Books/University of Nebraska Press, 2026). This marks a historic milestone for the Theodore Roosevelt Association, as Cullinane becomes the first individual to receive the prestigious Book Prize twice. He previously received the award in 2018 for Theodore Roosevelt's Ghost: The History and Memory of an American Icon (LSU Press), a comprehensive examination of Theodore Roosevelt's legacy and how successive generations have shaped his place in American history and popular memory. In his latest work, Cullinane offers a compelling examination of the influential yet often overlooked circle of friends, advisers, and tennis partners who helped shape Theodore Roosevelt's presidency. Known as the \"Tennis Cabinet,\" this diverse group played significant roles in advancing consumer protections, corporate regulation, environmental conservation, government reform, and American diplomacy. By looking beyond Theodore Roosevelt's towering personality, Cullinane provides a fresh perspective on his administration and the individuals who helped transform the United States into a modern global power. “Dr. Cullinane’s book is a new look at Roosevelt’s presidency and demonstrates that TR did not achieve his remarkable legacy on his own.” said Gregory Wynn, President and Chairman of the Theodore Roosevelt Association and Chair of the Book Prize Committee. 2026 Children's Book Prize In a unanimous decision, the 2026 Theodore Roosevelt Association Children's Book Prize will be presented to author Kate Hannigan and illustrator Stacy Innerst for their book, My Word, Theodore!: How Books, Writing, and Reading Saved Theodore Roosevelt (Calkins Creek, 2026). Through Hannigan's engaging storytelling and Innerst's captivating illustrations, the picture book explores how Roosevelt's lifelong passion for reading and writing helped him overcome adversity, develop his character, and become one of America's most consequential leaders. Members of the selection committee praised the book's distinctive approach to Roosevelt's life, its educational value, and its ability to encourage young readers to discover the transformative power of literature. \"With its quirky illustrations, historically accurate text, and bountiful supplemental material, My Word, Theodore! offers a feast for the eyes and minds of children and adults\" said Duane Jundt, Chair of the Theodore Roosevelt Association Children's Book Prize Committee. The Theodore Roosevelt Association's annual Book Prizes celebrate excellence in historical scholarship and children's literature while advancing the TRA’s mission to preserve and promote Theodore Roosevelt's legacy and inspire the next generation of leaders.",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 100.0,
+   "price_max": 100.0,
+   "registration_required": true,
+   "registration_url": "https://www.theodoreroosevelt.org/content.aspx?page_id=4002&club_id=991271&item_id=3176207",
+   "venue": {
+    "name": "Explorer's Club",
+    "address": "46 East 70th Street (off Park Avenue), New York, NY  10021, USA",
+    "city": null,
+    "region": null,
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Theodore Roosevelt Association",
+   "kind": "event",
+   "categories": [
+    "TR-Related Event or Exhibit"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "62cb1bd4ef40",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "capacity": null
+   },
+   "id": "f7249ca47f35cc9d",
+   "summary": "J oin us on Saturday, March 13, 2027, for the Theodore Roosevelt Association Book Award Luncheon at The Explorers Club in New York City! Guests can enjoy an exclusive tour of The Explorers Club featuring fascinating…",
+   "source_name": "Theodore Roosevelt Association",
+   "also_listed": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "region_label": "National"
   },
   {
    "source": "nps",
@@ -2478,7 +2530,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2533,7 +2585,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2588,7 +2640,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2643,7 +2695,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -2698,7 +2750,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2753,7 +2805,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2808,7 +2860,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2863,7 +2915,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -2918,7 +2970,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -2973,7 +3025,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -3028,7 +3080,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3083,7 +3135,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3138,7 +3190,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3193,7 +3245,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3248,7 +3300,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -3303,7 +3355,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3358,7 +3410,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3413,7 +3465,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3468,7 +3520,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3523,7 +3575,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -3578,7 +3630,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3633,7 +3685,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3688,7 +3740,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3743,7 +3795,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3798,7 +3850,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -3853,7 +3905,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3908,7 +3960,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -3963,7 +4015,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4018,7 +4070,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4073,7 +4125,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -4128,7 +4180,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4183,7 +4235,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4238,7 +4290,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4293,7 +4345,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4348,7 +4400,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -4403,7 +4455,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -4458,7 +4510,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4513,7 +4565,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4568,7 +4620,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4623,7 +4675,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4678,7 +4730,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -4733,7 +4785,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4788,7 +4840,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4843,7 +4895,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4898,7 +4950,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -4953,7 +5005,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -5008,7 +5060,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5063,7 +5115,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5118,7 +5170,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5173,7 +5225,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5228,7 +5280,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -5283,7 +5335,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5338,7 +5390,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5393,7 +5445,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5448,7 +5500,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5503,7 +5555,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -5558,7 +5610,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5613,7 +5665,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5668,7 +5720,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5723,7 +5775,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5778,7 +5830,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -5833,7 +5885,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -5888,7 +5940,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5943,7 +5995,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -5998,7 +6050,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -6053,7 +6105,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY"
   },
   {
@@ -6108,7 +6160,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   }
  ]

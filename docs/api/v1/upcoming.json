@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:23:46+00:00",
+ "generated": "2026-12-24T10:22:40+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
@@ -62,7 +62,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -112,7 +112,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Buffalo, NY"
   },
   {
@@ -162,7 +162,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Buffalo, NY"
   },
   {
@@ -212,7 +212,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Buffalo, NY"
   },
   {
@@ -262,70 +262,15 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Buffalo, NY"
-  },
-  {
-   "source": "trpl",
-   "source_event_id": "family-crafting-time",
-   "title": "Family Crafting Time",
-   "start": "2026-12-23T10:30:00-07:00",
-   "end": "2026-12-23T13:30:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/daily-activity/family-crafting-time",
-   "description": "Families are invited to the Hunter Classroom for drop-in holiday crafting with natural materials. Projects may include salt dough ornaments, popcorn and cranberry garland, and dried orange strings, all made to take home for your own tree. Stay for one craft or the whole morning.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-10/20260703-TRPL-GO-03519-sRGB.jpg.webp?h=fca28d8e&itok=SPmWGPUn",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": null,
-   "price_min": 5.0,
-   "price_max": 5.0,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/daily-activity/family-crafting-time",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "program",
-   "categories": [
-    "Daily Activity"
-   ],
-   "audiences": [
-    "Family"
-   ],
-   "recurring": false,
-   "series_id": "1b6c0ad8a0af",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Accessible for all",
-   "extra": {
-    "room": "Hunter Classroom",
-    "setting": "Indoor"
-   },
-   "id": "47e8b5a7f3871bc3",
-   "summary": "Families are invited to the Hunter Classroom for drop-in holiday crafting with natural materials. Projects may include salt dough ornaments, popcorn and cranberry garland, and dried orange strings, all made to take home…",
-   "source_name": "Theodore Roosevelt Presidential Library",
-   "also_listed": [],
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-12-23",
-   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
    "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
    "title": "House Tour",
-   "start": "2026-12-23T11:00:00-05:00",
-   "end": "2026-12-23T11:45:00-05:00",
+   "start": "2026-12-24T11:00:00-05:00",
+   "end": "2026-12-24T11:45:00-05:00",
    "all_day": false,
    "timezone": "America/New_York",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
@@ -367,12 +312,12 @@
     "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
     "contact": "thrb_info@nps.gov"
    },
-   "id": "cee241d0c85f7307",
+   "id": "f811dd97f7b70a39",
    "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "New York, NY",
    "occurrences": 348
   },
@@ -380,8 +325,8 @@
    "source": "trpl",
    "source_event_id": "free-final-hour",
    "title": "Free Final Hour",
-   "start": "2026-12-23T15:00:00-07:00",
-   "end": "2026-12-23T16:00:00-07:00",
+   "start": "2026-12-24T15:00:00-07:00",
+   "end": "2026-12-24T16:00:00-07:00",
    "all_day": false,
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
@@ -423,69 +368,14 @@
     "room": "Accessibility",
     "setting": "Indoor"
    },
-   "id": "57cb4f3a801a5c16",
+   "id": "19dd54167749e130",
    "summary": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND",
    "occurrences": 95
-  },
-  {
-   "source": "trpl",
-   "source_event_id": "theodore-roosevelt-and-american-empire-tour",
-   "title": "Theodore Roosevelt and American Empire Tour",
-   "start": "2026-12-23T15:00:00-07:00",
-   "end": "2026-12-23T16:00:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
-   "description": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-11/roosevelt_and_the_canal.jpg.webp?h=32751ef5&itok=rfSf4npc",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": null,
-   "price_min": 0.0,
-   "price_max": 0.0,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "tour",
-   "categories": [
-    "Specialty Tour"
-   ],
-   "audiences": [
-    "All Ages"
-   ],
-   "recurring": false,
-   "series_id": "1b43374f83cb",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Accessible for all",
-   "extra": {
-    "room": "West Lobby",
-    "setting": "Indoor"
-   },
-   "id": "a6693265eebb5673",
-   "summary": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
-   "source_name": "Theodore Roosevelt Presidential Library",
-   "also_listed": [],
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "region_label": "Medora, ND"
   },
   {
    "source": "fosh",
@@ -534,7 +424,7 @@
    "source_name": "Friends of Sagamore Hill",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -590,7 +480,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Oyster Bay, NY",
    "occurrences": 2
   },
@@ -646,9 +536,9 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND",
-   "occurrences": 2
+   "occurrences": 4
   },
   {
    "source": "trpl",
@@ -702,9 +592,64 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND",
-   "occurrences": 3
+   "occurrences": 4
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "theodore-roosevelt-and-american-empire-tour",
+   "title": "Theodore Roosevelt and American Empire Tour",
+   "start": "2026-12-30T15:00:00-07:00",
+   "end": "2026-12-30T16:00:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
+   "description": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2026-11/roosevelt_and_the_canal.jpg.webp?h=32751ef5&itok=rfSf4npc",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": null,
+   "price_min": 0.0,
+   "price_max": 0.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/theodore-roosevelt-and-american-empire-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": false,
+   "series_id": "1b43374f83cb",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "West Lobby",
+    "setting": "Indoor"
+   },
+   "id": "7ddafbff983192ec",
+   "summary": "A 60-minute guided tour of how Theodore Roosevelt’s beliefs about earning one’s place shaped America’s rise as a world power, and who paid the price.",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -759,7 +704,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -815,7 +760,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Oyster Bay, NY",
    "occurrences": 9
   },
@@ -871,7 +816,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -926,7 +871,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Medora, ND"
   },
   {
@@ -981,8 +926,60 @@
    "source_name": "Smithsonian Institution",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "Washington, DC"
+  },
+  {
+   "source": "tra",
+   "source_event_id": "3176207",
+   "title": "Theodore Roosevelt Association Book Prize Luncheon",
+   "start": "2027-03-13T11:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.theodoreroosevelt.org/content.aspx?page_id=4002&club_id=991271&item_id=3176207",
+   "description": "J oin us on Saturday, March 13, 2027, for the Theodore Roosevelt Association Book Award Luncheon at The Explorers Club in New York City! Guests can enjoy an exclusive tour of The Explorers Club featuring fascinating Theodore Roosevelt artifacts, enjoy a delicious lunch, and sit in on engaging talks with the 2026 Book Prize Winners: Michael Patrick Cullinane, Kate Hannigan, Stacy Innerst. Stick around afterward for a book signing too! About the Winners 2026 Book Prize The Theodore Roosevelt Association Book Prize will be presented to Michael Patrick Cullinane for his book, Theodore Roosevelt and the Tennis Cabinet (Potomac Books/University of Nebraska Press, 2026). This marks a historic milestone for the Theodore Roosevelt Association, as Cullinane becomes the first individual to receive the prestigious Book Prize twice. He previously received the award in 2018 for Theodore Roosevelt's Ghost: The History and Memory of an American Icon (LSU Press), a comprehensive examination of Theodore Roosevelt's legacy and how successive generations have shaped his place in American history and popular memory. In his latest work, Cullinane offers a compelling examination of the influential yet often overlooked circle of friends, advisers, and tennis partners who helped shape Theodore Roosevelt's presidency. Known as the \"Tennis Cabinet,\" this diverse group played significant roles in advancing consumer protections, corporate regulation, environmental conservation, government reform, and American diplomacy. By looking beyond Theodore Roosevelt's towering personality, Cullinane provides a fresh perspective on his administration and the individuals who helped transform the United States into a modern global power. “Dr. Cullinane’s book is a new look at Roosevelt’s presidency and demonstrates that TR did not achieve his remarkable legacy on his own.” said Gregory Wynn, President and Chairman of the Theodore Roosevelt Association and Chair of the Book Prize Committee. 2026 Children's Book Prize In a unanimous decision, the 2026 Theodore Roosevelt Association Children's Book Prize will be presented to author Kate Hannigan and illustrator Stacy Innerst for their book, My Word, Theodore!: How Books, Writing, and Reading Saved Theodore Roosevelt (Calkins Creek, 2026). Through Hannigan's engaging storytelling and Innerst's captivating illustrations, the picture book explores how Roosevelt's lifelong passion for reading and writing helped him overcome adversity, develop his character, and become one of America's most consequential leaders. Members of the selection committee praised the book's distinctive approach to Roosevelt's life, its educational value, and its ability to encourage young readers to discover the transformative power of literature. \"With its quirky illustrations, historically accurate text, and bountiful supplemental material, My Word, Theodore! offers a feast for the eyes and minds of children and adults\" said Duane Jundt, Chair of the Theodore Roosevelt Association Children's Book Prize Committee. The Theodore Roosevelt Association's annual Book Prizes celebrate excellence in historical scholarship and children's literature while advancing the TRA’s mission to preserve and promote Theodore Roosevelt's legacy and inspire the next generation of leaders.",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 100.0,
+   "price_max": 100.0,
+   "registration_required": true,
+   "registration_url": "https://www.theodoreroosevelt.org/content.aspx?page_id=4002&club_id=991271&item_id=3176207",
+   "venue": {
+    "name": "Explorer's Club",
+    "address": "46 East 70th Street (off Park Avenue), New York, NY  10021, USA",
+    "city": null,
+    "region": null,
+    "postal_code": null,
+    "country": "US",
+    "lat": null,
+    "lon": null
+   },
+   "organizer": "Theodore Roosevelt Association",
+   "kind": "event",
+   "categories": [
+    "TR-Related Event or Exhibit"
+   ],
+   "audiences": [],
+   "recurring": false,
+   "series_id": "62cb1bd4ef40",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "capacity": null
+   },
+   "id": "f7249ca47f35cc9d",
+   "summary": "J oin us on Saturday, March 13, 2027, for the Theodore Roosevelt Association Book Award Luncheon at The Explorers Club in New York City! Guests can enjoy an exclusive tour of The Explorers Club featuring fascinating…",
+   "source_name": "Theodore Roosevelt Association",
+   "also_listed": [],
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "region_label": "National"
   },
   {
    "source": "tra",
@@ -1033,7 +1030,7 @@
    "source_name": "Theodore Roosevelt Association",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "region_label": "National"
   }
  ]

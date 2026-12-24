@@ -11,7 +11,7 @@ X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://trevents.labs.trlibrary.com/ics/virtual.ics
 BEGIN:VEVENT
 UID:867be94dc5dcc74b@trevents.labs.trlibrary.com
-DTSTAMP:20261223T102346Z
+DTSTAMP:20261224T102240Z
 DTSTART:20270304T170000Z
 DTEND:20270304T183000Z
 SUMMARY:Millionaires Row to Embassy Row: Architectural Ambition in Washingt
