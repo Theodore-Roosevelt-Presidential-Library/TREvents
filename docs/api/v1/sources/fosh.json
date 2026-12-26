@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:22:40+00:00",
+ "generated": "2026-12-26T10:22:20+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
@@ -11,63 +11,12 @@
   "type": "core",
   "region": "Oyster Bay, NY",
   "ok": true,
-  "count": 1,
+  "count": 0,
   "error": null,
-  "last_success": "2026-12-25",
-  "checked": "2026-12-25T10:21:13+00:00",
-  "seconds": 14.4
+  "last_success": "2026-12-26",
+  "checked": "2026-12-26T10:21:11+00:00",
+  "seconds": 14.0
  },
- "count": 1,
- "events": [
-  {
-   "source": "fosh",
-   "source_event_id": "b6a5c7c3-e593-448f-aa5a-500213b5d712",
-   "title": "Christmas Day!",
-   "start": "2026-12-25",
-   "end": null,
-   "all_day": true,
-   "timezone": "America/New_York",
-   "url": "https://friendsofsagamorehill.org/events",
-   "description": "Buildings are closed!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "unknown",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": null,
-   "registration_url": null,
-   "venue": {
-    "name": "Sagamore Hill NHS",
-    "address": "20 Sagamore Hill Road, Oyster Bay, NY",
-    "city": "Oyster Bay",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": "Friends of Sagamore Hill",
-   "kind": "event",
-   "categories": [],
-   "audiences": [],
-   "recurring": false,
-   "series_id": "41c33f7177f2",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "time_text": "All Day"
-   },
-   "id": "160942b1b108910d",
-   "summary": "Buildings are closed!",
-   "source_name": "Friends of Sagamore Hill",
-   "also_listed": [],
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-25",
-   "region_label": "Oyster Bay, NY"
-  }
- ]
+ "count": 0,
+ "events": []
 }
