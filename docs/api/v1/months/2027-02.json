@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-26T10:22:20+00:00",
+ "generated": "2026-12-27T10:21:51+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
  "month": "2027-02",
- "count": 100,
+ "count": 108,
  "events": [
   {
    "source": "nps",
@@ -58,7 +58,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -113,7 +113,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -168,7 +168,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -223,7 +223,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -278,7 +278,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -333,7 +333,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -388,7 +388,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -443,7 +443,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -498,7 +498,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -553,7 +553,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -608,7 +608,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -663,7 +663,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -718,7 +718,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -773,7 +773,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -828,7 +828,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -883,8 +883,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "tr-deep-dive-tour",
+   "title": "T.R. Deep-Dive Tour",
+   "start": "2027-02-06T11:00:00-07:00",
+   "end": "2027-02-06T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "5b44e4f8f95d",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor"
+   },
+   "id": "4d716f1c5f6bda6c",
+   "summary": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -938,7 +993,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -993,7 +1048,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1048,7 +1103,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1103,7 +1158,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -1158,8 +1213,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "architecture-and-sustainability-tour",
+   "title": "Architecture and Sustainability Tour",
+   "start": "2027-02-07T11:00:00-07:00",
+   "end": "2027-02-07T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "description": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and architecture shaped by the surrounding landscape.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Snohetta-TRPL-4-Lobby-CopyrightPlomp-FINAL_0.jpg.webp?h=7ae0bea3&itok=Gkbz6Wu3",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "537182e7ada6",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor & Outdoor"
+   },
+   "id": "87c5add26651f62c",
+   "summary": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -1213,7 +1323,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1268,7 +1378,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1323,7 +1433,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1378,7 +1488,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -1433,7 +1543,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1488,7 +1598,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1543,7 +1653,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1598,7 +1708,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1653,7 +1763,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -1708,7 +1818,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1763,7 +1873,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1818,7 +1928,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1873,7 +1983,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -1928,7 +2038,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -1983,7 +2093,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2038,7 +2148,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2093,7 +2203,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2148,7 +2258,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2203,7 +2313,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -2258,8 +2368,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "tr-deep-dive-tour",
+   "title": "T.R. Deep-Dive Tour",
+   "start": "2027-02-13T11:00:00-07:00",
+   "end": "2027-02-13T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "5b44e4f8f95d",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor"
+   },
+   "id": "ea7603382362bde0",
+   "summary": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -2313,7 +2478,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2368,7 +2533,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2423,7 +2588,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2478,7 +2643,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -2533,8 +2698,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "architecture-and-sustainability-tour",
+   "title": "Architecture and Sustainability Tour",
+   "start": "2027-02-14T11:00:00-07:00",
+   "end": "2027-02-14T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "description": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and architecture shaped by the surrounding landscape.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Snohetta-TRPL-4-Lobby-CopyrightPlomp-FINAL_0.jpg.webp?h=7ae0bea3&itok=Gkbz6Wu3",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "537182e7ada6",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor & Outdoor"
+   },
+   "id": "5888b6178f4133d3",
+   "summary": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -2588,7 +2808,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2643,7 +2863,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2698,7 +2918,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2753,7 +2973,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -2808,7 +3028,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2863,7 +3083,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2918,7 +3138,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -2973,7 +3193,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3028,7 +3248,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -3083,7 +3303,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3138,7 +3358,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3193,7 +3413,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3248,7 +3468,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3303,7 +3523,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -3358,7 +3578,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3413,7 +3633,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3468,7 +3688,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3523,7 +3743,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3578,7 +3798,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -3633,8 +3853,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "tr-deep-dive-tour",
+   "title": "T.R. Deep-Dive Tour",
+   "start": "2027-02-20T11:00:00-07:00",
+   "end": "2027-02-20T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "5b44e4f8f95d",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor"
+   },
+   "id": "536b9f48aa41899e",
+   "summary": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -3688,7 +3963,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3743,7 +4018,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3798,7 +4073,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -3853,7 +4128,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -3908,8 +4183,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "architecture-and-sustainability-tour",
+   "title": "Architecture and Sustainability Tour",
+   "start": "2027-02-21T11:00:00-07:00",
+   "end": "2027-02-21T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "description": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and architecture shaped by the surrounding landscape.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Snohetta-TRPL-4-Lobby-CopyrightPlomp-FINAL_0.jpg.webp?h=7ae0bea3&itok=Gkbz6Wu3",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "537182e7ada6",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor & Outdoor"
+   },
+   "id": "7330c696ea4d2c88",
+   "summary": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -3963,7 +4293,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4018,7 +4348,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4073,7 +4403,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4128,7 +4458,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -4183,7 +4513,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4238,7 +4568,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4293,7 +4623,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4348,7 +4678,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4403,7 +4733,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -4458,7 +4788,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4513,7 +4843,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4568,7 +4898,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4623,7 +4953,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4678,7 +5008,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -4733,7 +5063,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4788,7 +5118,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4843,7 +5173,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4898,7 +5228,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -4953,7 +5283,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -5008,8 +5338,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "tr-deep-dive-tour",
+   "title": "T.R. Deep-Dive Tour",
+   "start": "2027-02-27T11:00:00-07:00",
+   "end": "2027-02-27T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "5b44e4f8f95d",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor"
+   },
+   "id": "989efcde38bc2dcc",
+   "summary": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -5063,7 +5448,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -5118,7 +5503,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -5173,7 +5558,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -5228,7 +5613,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -5283,8 +5668,63 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "architecture-and-sustainability-tour",
+   "title": "Architecture and Sustainability Tour",
+   "start": "2027-02-28T11:00:00-07:00",
+   "end": "2027-02-28T12:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "description": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and architecture shaped by the surrounding landscape.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Snohetta-TRPL-4-Lobby-CopyrightPlomp-FINAL_0.jpg.webp?h=7ae0bea3&itok=Gkbz6Wu3",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "537182e7ada6",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor & Outdoor"
+   },
+   "id": "8eb40107331c03d1",
+   "summary": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND"
   },
   {
    "source": "nps",
@@ -5338,7 +5778,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -5393,7 +5833,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -5448,7 +5888,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY"
   },
   {
@@ -5503,7 +5943,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   }
  ]

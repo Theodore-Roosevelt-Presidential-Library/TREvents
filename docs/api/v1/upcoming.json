@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:22:20+00:00",
+ "generated": "2026-12-27T10:21:51+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
@@ -62,7 +62,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -112,7 +112,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Buffalo, NY"
   },
   {
@@ -162,7 +162,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Buffalo, NY"
   },
   {
@@ -212,7 +212,7 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Buffalo, NY"
   },
   {
@@ -262,15 +262,15 @@
    "source_name": "Theodore Roosevelt Inaugural Site",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Buffalo, NY"
   },
   {
    "source": "nps",
    "source_event_id": "F74E6B30-C0E1-3202-5599292816FFD616",
    "title": "Guided Grounds Tour",
-   "start": "2026-12-26T10:30:00-05:00",
-   "end": "2026-12-26T11:15:00-05:00",
+   "start": "2026-12-27T10:30:00-05:00",
+   "end": "2026-12-27T11:15:00-05:00",
    "all_day": false,
    "timezone": "America/New_York",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=F74E6B30-C0E1-3202-5599292816FFD616",
@@ -301,7 +301,7 @@
     "Walk"
    ],
    "audiences": [],
-   "recurring": true,
+   "recurring": false,
    "series_id": "2ca96aec1183",
    "status": "scheduled",
    "relevance": "core",
@@ -313,21 +313,20 @@
     "reservation_info": "No reservation is required.",
     "contact": "SAHI_Information@nps.gov"
    },
-   "id": "3f41abe17b8469be",
+   "id": "595449afaaf12628",
    "summary": "Step back in time with the Roosevelts and hear stories about their lives at Sagamore Hill. This will be a 30-45 minute guided walk around the grounds of Sagamore Hill. The tour will begin at the picnic area, with stops…",
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
-   "region_label": "Oyster Bay, NY",
-   "occurrences": 2
+   "last_seen": "2026-12-27",
+   "region_label": "Oyster Bay, NY"
   },
   {
    "source": "nps",
    "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
    "title": "House Tour",
-   "start": "2026-12-26T11:00:00-05:00",
-   "end": "2026-12-26T11:45:00-05:00",
+   "start": "2026-12-27T11:00:00-05:00",
+   "end": "2026-12-27T11:45:00-05:00",
    "all_day": false,
    "timezone": "America/New_York",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
@@ -369,77 +368,21 @@
     "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
     "contact": "thrb_info@nps.gov"
    },
-   "id": "4600752a0c84be5a",
+   "id": "c69099b590fe1fc5",
    "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "New York, NY",
-   "occurrences": 348
-  },
-  {
-   "source": "trpl",
-   "source_event_id": "tr-deep-dive-tour",
-   "title": "T.R. Deep-Dive Tour",
-   "start": "2026-12-26T11:30:00-07:00",
-   "end": "2026-12-26T12:45:00-07:00",
-   "all_day": false,
-   "timezone": "America/Denver",
-   "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
-   "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
-   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "paid",
-   "cost_note": null,
-   "price_min": 25.0,
-   "price_max": 25.0,
-   "registration_required": null,
-   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
-   "venue": {
-    "name": "Theodore Roosevelt Presidential Library",
-    "address": "3410 Chateau Rd",
-    "city": "Medora",
-    "region": "ND",
-    "postal_code": "58645",
-    "country": "US",
-    "lat": 46.9167713,
-    "lon": -103.5486042
-   },
-   "organizer": "Theodore Roosevelt Presidential Library",
-   "kind": "tour",
-   "categories": [
-    "Specialty Tour"
-   ],
-   "audiences": [
-    "All Ages"
-   ],
-   "recurring": true,
-   "series_id": "5b44e4f8f95d",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": "Accessible for all",
-   "extra": {
-    "room": "Lobby",
-    "setting": "Indoor"
-   },
-   "id": "8ac7460bc71b0933",
-   "summary": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique…",
-   "source_name": "Theodore Roosevelt Presidential Library",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
-   "region_label": "Medora, ND",
-   "occurrences": 4
+   "occurrences": 344
   },
   {
    "source": "trpl",
    "source_event_id": "architecture-and-sustainability-tour",
    "title": "Architecture and Sustainability Tour",
-   "start": "2026-12-26T14:00:00-07:00",
-   "end": "2026-12-26T15:15:00-07:00",
+   "start": "2026-12-27T11:30:00-07:00",
+   "end": "2026-12-27T12:45:00-07:00",
    "all_day": false,
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/specialty-tour/architecture-and-sustainability-tour",
@@ -481,21 +424,77 @@
     "room": "Lobby",
     "setting": "Indoor & Outdoor"
    },
-   "id": "77ce99cfdaa97b7e",
+   "id": "00d80fdad0f52c27",
    "summary": "Hear how the Theodore Roosevelt Presidential Library honors T.R.'s conservation legacy through its own design. Walk the building and grounds to discover sustainable materials, land stewardship practices, and…",
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND",
-   "occurrences": 4
+   "occurrences": 11
+  },
+  {
+   "source": "trpl",
+   "source_event_id": "tr-deep-dive-tour",
+   "title": "T.R. Deep-Dive Tour",
+   "start": "2026-12-27T14:00:00-07:00",
+   "end": "2026-12-27T15:15:00-07:00",
+   "all_day": false,
+   "timezone": "America/Denver",
+   "url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "description": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique stories only objects can tell.",
+   "image": "https://www.trlibrary.com/sites/default/files/styles/16_9__l/public/2025-07/Image-5--1-.png.webp?h=3c1e4160&itok=tMMd9TU5",
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "paid",
+   "cost_note": null,
+   "price_min": 25.0,
+   "price_max": 25.0,
+   "registration_required": null,
+   "registration_url": "https://www.trlibrary.com/calendar/specialty-tour/tr-deep-dive-tour",
+   "venue": {
+    "name": "Theodore Roosevelt Presidential Library",
+    "address": "3410 Chateau Rd",
+    "city": "Medora",
+    "region": "ND",
+    "postal_code": "58645",
+    "country": "US",
+    "lat": 46.9167713,
+    "lon": -103.5486042
+   },
+   "organizer": "Theodore Roosevelt Presidential Library",
+   "kind": "tour",
+   "categories": [
+    "Specialty Tour"
+   ],
+   "audiences": [
+    "All Ages"
+   ],
+   "recurring": true,
+   "series_id": "5b44e4f8f95d",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": "Accessible for all",
+   "extra": {
+    "room": "Lobby",
+    "setting": "Indoor"
+   },
+   "id": "22ecd55efa74d880",
+   "summary": "Examine Theodore Roosevelt's remarkable life through the objects he left behind. Discover what material culture reveals about TR's carefully crafted identity, political philosophy, and enduring legacy — and the unique…",
+   "source_name": "Theodore Roosevelt Presidential Library",
+   "also_listed": [],
+   "first_seen": "2026-10-18",
+   "last_seen": "2026-12-27",
+   "region_label": "Medora, ND",
+   "occurrences": 10
   },
   {
    "source": "trpl",
    "source_event_id": "free-final-hour",
    "title": "Free Final Hour",
-   "start": "2026-12-26T15:00:00-07:00",
-   "end": "2026-12-26T16:00:00-07:00",
+   "start": "2026-12-27T15:00:00-07:00",
+   "end": "2026-12-27T16:00:00-07:00",
    "all_day": false,
    "timezone": "America/Denver",
    "url": "https://www.trlibrary.com/calendar/daily-activity/free-final-hour",
@@ -537,14 +536,14 @@
     "room": "Accessibility",
     "setting": "Indoor"
    },
-   "id": "d41ecee3dac6348a",
+   "id": "6ca8fa04e0698ee6",
    "summary": "Enjoy free admission during the final hour of each day the Library is open, November 1 through April 30. A timed ticket is required, so reserve a free ticket in advance.",
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND",
-   "occurrences": 95
+   "occurrences": 94
   },
   {
    "source": "trpl",
@@ -598,7 +597,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -654,7 +653,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -710,7 +709,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Oyster Bay, NY",
    "occurrences": 9
   },
@@ -766,7 +765,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -821,7 +820,7 @@
    "source_name": "Theodore Roosevelt Presidential Library",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Medora, ND"
   },
   {
@@ -876,7 +875,7 @@
    "source_name": "Smithsonian Institution",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "Washington, DC"
   },
   {
@@ -928,7 +927,7 @@
    "source_name": "Theodore Roosevelt Association",
    "also_listed": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "National"
   },
   {
@@ -980,7 +979,7 @@
    "source_name": "Theodore Roosevelt Association",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "region_label": "National"
   }
  ]
