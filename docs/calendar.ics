@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT6H
 SOURCE;VALUE=URI:https://trevents.labs.trlibrary.com/calendar.ics
 BEGIN:VEVENT
 UID:72ffbb8a6f6a8fea@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20270111
 SUMMARY:In the Room: Sixty Years on the Front Lines of History
@@ -32,78 +32,8 @@ CATEGORIES:Theodore Roosevelt Presidential Library,In person,Paid,Exhibitio
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:034b65f8a9cb7150@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20270101
-SUMMARY:Giving TRee
-DESCRIPTION:In person\n\nInspired by Theodore Roosevelt’s legacy of civic
-  engagement and helping the less fortunate\, the TRSite is collecting dona
- tions on behalf of the Homeless Alliance of Western New York\, a local org
- anization that makes a…\n\nListed by Theodore Roosevelt Inaugural Site\n
- \nhttps://www.trsite.org/events/giving-tree
-LOCATION:Theodore Roosevelt Inaugural Site\, 641 Delaware Ave\, Buffalo\, N
- Y
-URL:https://www.trsite.org/events/giving-tree
-CATEGORIES:Theodore Roosevelt Inaugural Site,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:23e96f03941c8d1c@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-SUMMARY:Year-End Membership Drive
-DESCRIPTION:In person · Paid\n\nThis year marked the 125th anniversary of 
- Theodore Roosevelt’s unusual inauguration (right here in Buffalo\, NY)\,
-  as well as the 250th anniversary of the Declaration of Independence. In h
- onor of these milestones\, the TR…\n\nListed by Theodore Roosevelt Inaug
- ural Site\n\nhttps://www.trsite.org/events/year-end-membership-drive
-LOCATION:Theodore Roosevelt Inaugural Site\, 641 Delaware Ave\, Buffalo\, N
- Y
-URL:https://www.trsite.org/events/year-end-membership-drive
-CATEGORIES:Theodore Roosevelt Inaugural Site,In person,Paid,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:97993ad884d5a016@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
-DTSTART:20261201T150000Z
-DTEND:20261231T170000Z
-SUMMARY:Christmas @ the Carriage House
-DESCRIPTION:In person · Free · No charge to browse in the bookstore. Othe
- rwise\, standard admission applies.\n\n“Christmas at the Carriage House
- ” re-imagines the TR Site’s holiday celebrations\, while continuing ou
- r long-term partnership with the 8th District Federated Garden Clubs of NY
- S. Members from nine (9) different Western…\n\nListed by Theodore Roosev
- elt Inaugural Site\n\nhttps://www.trsite.org/events/christmas-the-carriage
- -house
-LOCATION:Theodore Roosevelt Inaugural Site\, 641 Delaware Ave\, Buffalo\, N
- Y
-URL:https://www.trsite.org/events/christmas-the-carriage-house
-CATEGORIES:Theodore Roosevelt Inaugural Site,In person,Free,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1bbe5f2b52c23d2b@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
-DTSTART:20261201T150000Z
-DTEND:20261231T170000Z
-SUMMARY:December State-of-the-Month
-DESCRIPTION:In person\n\nEach month\, we (randomly) choose one state\, and 
- in-person visitors from that state will receive a special 10% discount on 
- all bookstore purchases. December’s State-of-the-Month is . . . MICHIGAN
- !\n\nListed by Theodore Roosevelt Inaugural Site\n\nhttps://www.trsite.org
- /events/december-state-of-the-month
-LOCATION:Theodore Roosevelt Inaugural Site\, 641 Delaware Ave\, Buffalo\, N
- Y
-URL:https://www.trsite.org/events/december-state-of-the-month
-CATEGORIES:Theodore Roosevelt Inaugural Site,In person,Event
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:c043043a1205d1fb@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART:20270102T153000Z
 DTEND:20270102T163000Z
 SUMMARY:Welcome in 2027 with a Ranger Hike
@@ -123,7 +53,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f8dd31545e4ecd3e@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART:20270106T210000Z
 DTEND:20270106T220000Z
 SUMMARY:Decision Time Tour
@@ -142,7 +72,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f7d2ef1c9099aa8d@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART:20270124T150000Z
 DTEND:20270124T170000Z
 SUMMARY:Butchery Workshop
@@ -161,7 +91,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:867be94dc5dcc74b@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART:20270304T170000Z
 DTEND:20270304T183000Z
 SUMMARY:Millionaires Row to Embassy Row: Architectural Ambition in Washingt
@@ -179,7 +109,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f7249ca47f35cc9d@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART:20270313T160000Z
 DTEND:20270313T170000Z
 SUMMARY:Theodore Roosevelt Association Book Prize Luncheon
@@ -198,7 +128,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1f2d12fe3d2a61c7@trevents.labs.trlibrary.com
-DTSTAMP:20261231T102248Z
+DTSTAMP:20270101T102200Z
 DTSTART:20270604T120000Z
 DTEND:20270614T210000Z
 SUMMARY:Theodore Roosevelt Association Strenuous Life Adventure Africa Expe
