@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:22:00+00:00",
+ "generated": "2027-01-02T10:22:40+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": "https://trevents.labs.trlibrary.com/api/v1/sources.json",
@@ -11,344 +11,14 @@
   "type": "core",
   "region": "NY, DC, ND",
   "ok": true,
-  "count": 361,
+  "count": 358,
   "error": null,
-  "last_success": "2027-01-01",
-  "checked": "2027-01-01T10:21:28+00:00",
-  "seconds": 1.1
+  "last_success": "2027-01-02",
+  "checked": "2027-01-02T10:21:14+00:00",
+  "seconds": 1.5
  },
- "count": 360,
+ "count": 358,
  "events": [
-  {
-   "source": "nps",
-   "source_event_id": "B7939008-1DD8-B71B-0B2906853FE4EFC1",
-   "title": "Closed",
-   "start": "2027-01-01",
-   "end": null,
-   "all_day": true,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=B7939008-1DD8-B71B-0B2906853FE4EFC1",
-   "description": "Closed for New Year`s holiday.",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "unknown",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": false,
-   "registration_url": null,
-   "venue": {
-    "name": "Theodore Roosevelt Inaugural National Historic Site",
-    "address": "641 Delaware Avenue, Buffalo, NY",
-    "city": "Buffalo",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": null,
-    "lon": null
-   },
-   "organizer": "Theodore Roosevelt Inaugural National Historic Site",
-   "kind": "closure",
-   "categories": [
-    "Other"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "cd939208a517",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thri",
-    "nps_category": "Regular Program",
-    "reservation_info": null,
-    "contact": "7168840095"
-   },
-   "id": "eb576e4889749af7",
-   "summary": "Closed for New Year`s holiday.",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
-   "region_label": "Buffalo, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "C74CFBF4-155D-451F-67F32AD59E9AE7C4",
-   "title": "Closed",
-   "start": "2027-01-01T09:00:00-05:00",
-   "end": "2027-01-01T17:00:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=C74CFBF4-155D-451F-67F32AD59E9AE7C4",
-   "description": "Closed",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "unknown",
-   "cost_note": null,
-   "price_min": null,
-   "price_max": null,
-   "registration_required": false,
-   "registration_url": null,
-   "venue": {
-    "name": "Theodore Roosevelt Inaugural National Historic Site",
-    "address": "TR SIte",
-    "city": "Buffalo",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 42.90148,
-    "lon": -78.872415
-   },
-   "organizer": "Theodore Roosevelt Inaugural National Historic Site",
-   "kind": "closure",
-   "categories": [
-    "Other"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "a2776bb4177c",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thri",
-    "nps_category": "Regular Program",
-    "reservation_info": null,
-    "contact": null
-   },
-   "id": "3848b27d41c5e08b",
-   "summary": "Closed",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
-   "region_label": "Buffalo, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2027-01-01T11:00:00-05:00",
-   "end": "2027-01-01T11:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "f0896fcf98bb1ea0",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
-   "region_label": "New York, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2027-01-01T12:00:00-05:00",
-   "end": "2027-01-01T12:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "dd083a85f60e0b33",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
-   "region_label": "New York, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2027-01-01T14:00:00-05:00",
-   "end": "2027-01-01T14:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "3dfce8185a4498da",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
-   "region_label": "New York, NY"
-  },
-  {
-   "source": "nps",
-   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
-   "title": "House Tour",
-   "start": "2027-01-01T15:00:00-05:00",
-   "end": "2027-01-01T15:45:00-05:00",
-   "all_day": false,
-   "timezone": "America/New_York",
-   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
-   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "image": null,
-   "attendance": "in_person",
-   "online_url": null,
-   "cost": "free",
-   "cost_note": "House tours are free.",
-   "price_min": null,
-   "price_max": null,
-   "registration_required": true,
-   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
-   "venue": {
-    "name": "Theodore Roosevelt Birthplace National Historic Site",
-    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
-    "city": "New York",
-    "region": "NY",
-    "postal_code": null,
-    "country": "US",
-    "lat": 40.738672,
-    "lon": -73.988962
-   },
-   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
-   "kind": "tour",
-   "categories": [
-    "Guided Tour"
-   ],
-   "audiences": [],
-   "recurring": true,
-   "series_id": "82f0541ffe89",
-   "status": "scheduled",
-   "relevance": "core",
-   "matched_terms": [],
-   "accessibility": null,
-   "extra": {
-    "park_code": "thrb",
-    "nps_category": "Regular Event",
-    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
-    "contact": "thrb_info@nps.gov"
-   },
-   "id": "3c0da4b9a81afcf0",
-   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
-   "source_name": "National Park Service (Roosevelt sites)",
-   "also_listed": [],
-   "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
-   "region_label": "New York, NY"
-  },
   {
    "source": "nps",
    "source_event_id": "D3C1A7CC-928A-6CF7-0A811FAB5E0464B2",
@@ -402,7 +72,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -457,7 +127,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -512,7 +182,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -567,7 +237,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -622,7 +292,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -678,7 +348,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -733,7 +403,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -788,7 +458,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -843,7 +513,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -898,7 +568,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -953,7 +623,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1008,7 +678,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1063,7 +733,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1118,7 +788,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1173,7 +843,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1228,7 +898,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1283,7 +953,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1338,7 +1008,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1393,7 +1063,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1448,7 +1118,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1503,7 +1173,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1558,7 +1228,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1614,7 +1284,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -1669,7 +1339,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1724,7 +1394,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1779,7 +1449,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1834,7 +1504,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -1890,7 +1560,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -1945,7 +1615,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2000,7 +1670,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2055,7 +1725,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2110,7 +1780,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2165,7 +1835,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2220,7 +1890,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2275,7 +1945,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2330,7 +2000,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2385,7 +2055,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2440,7 +2110,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2495,7 +2165,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2550,7 +2220,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2605,7 +2275,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2660,7 +2330,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2715,7 +2385,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2770,7 +2440,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2826,7 +2496,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -2881,7 +2551,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2936,7 +2606,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -2991,7 +2661,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3046,7 +2716,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3102,7 +2772,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -3157,7 +2827,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3212,7 +2882,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3267,7 +2937,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3322,7 +2992,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3377,7 +3047,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3432,7 +3102,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3487,7 +3157,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3542,7 +3212,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3597,7 +3267,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3652,7 +3322,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3707,7 +3377,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3762,7 +3432,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3817,7 +3487,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3872,7 +3542,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3927,7 +3597,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -3982,7 +3652,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4038,7 +3708,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -4093,7 +3763,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4148,7 +3818,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4203,7 +3873,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4258,7 +3928,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4314,7 +3984,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -4369,7 +4039,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4424,7 +4094,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4479,7 +4149,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4534,7 +4204,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4589,7 +4259,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4644,7 +4314,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4699,7 +4369,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4754,7 +4424,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4809,7 +4479,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4864,7 +4534,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4919,7 +4589,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -4974,7 +4644,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5029,7 +4699,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5084,7 +4754,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5139,7 +4809,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5194,7 +4864,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5250,7 +4920,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -5305,7 +4975,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5360,7 +5030,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5415,7 +5085,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5470,7 +5140,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5526,7 +5196,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "Oyster Bay, NY"
   },
   {
@@ -5581,7 +5251,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5636,7 +5306,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5691,7 +5361,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5746,7 +5416,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5801,7 +5471,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5856,7 +5526,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5911,7 +5581,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -5966,7 +5636,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6021,7 +5691,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6076,7 +5746,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6131,7 +5801,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6186,7 +5856,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6241,7 +5911,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6296,7 +5966,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6351,7 +6021,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6406,7 +6076,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6461,7 +6131,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6516,7 +6186,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6571,7 +6241,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6626,7 +6296,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6681,7 +6351,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6736,7 +6406,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6791,7 +6461,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6846,7 +6516,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6901,7 +6571,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -6956,7 +6626,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7011,7 +6681,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7066,7 +6736,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7121,7 +6791,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7176,7 +6846,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7231,7 +6901,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7286,7 +6956,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7341,7 +7011,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7396,7 +7066,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7451,7 +7121,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7506,7 +7176,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7561,7 +7231,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7616,7 +7286,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7671,7 +7341,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7726,7 +7396,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7781,7 +7451,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7836,7 +7506,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7891,7 +7561,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -7946,7 +7616,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8001,7 +7671,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8056,7 +7726,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8111,7 +7781,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8166,7 +7836,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8221,7 +7891,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8276,7 +7946,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8331,7 +8001,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8386,7 +8056,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8441,7 +8111,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8496,7 +8166,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8551,7 +8221,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8606,7 +8276,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8661,7 +8331,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8716,7 +8386,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8771,7 +8441,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8826,7 +8496,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8881,7 +8551,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8936,7 +8606,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -8991,7 +8661,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9046,7 +8716,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9101,7 +8771,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9156,7 +8826,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9211,7 +8881,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9266,7 +8936,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9321,7 +8991,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9376,7 +9046,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9431,7 +9101,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9486,7 +9156,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9541,7 +9211,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9596,7 +9266,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9651,7 +9321,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9706,7 +9376,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9761,7 +9431,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9816,7 +9486,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9871,7 +9541,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9926,7 +9596,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -9981,7 +9651,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10036,7 +9706,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10091,7 +9761,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10146,7 +9816,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-10-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10201,7 +9871,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10256,7 +9926,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10311,7 +9981,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10366,7 +10036,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10421,7 +10091,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10476,7 +10146,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10531,7 +10201,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10586,7 +10256,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10641,7 +10311,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10696,7 +10366,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10751,7 +10421,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10806,7 +10476,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10861,7 +10531,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10916,7 +10586,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -10971,7 +10641,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11026,7 +10696,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-06",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11081,7 +10751,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11136,7 +10806,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11191,7 +10861,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11246,7 +10916,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11301,7 +10971,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11356,7 +11026,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11411,7 +11081,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11466,7 +11136,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11521,7 +11191,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11576,7 +11246,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11631,7 +11301,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11686,7 +11356,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11741,7 +11411,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11796,7 +11466,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11851,7 +11521,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11906,7 +11576,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -11961,7 +11631,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12016,7 +11686,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12071,7 +11741,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12126,7 +11796,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-13",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12181,7 +11851,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12236,7 +11906,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12291,7 +11961,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12346,7 +12016,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12401,7 +12071,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12456,7 +12126,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12511,7 +12181,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12566,7 +12236,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12621,7 +12291,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12676,7 +12346,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12731,7 +12401,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12786,7 +12456,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12841,7 +12511,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12896,7 +12566,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -12951,7 +12621,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13006,7 +12676,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13061,7 +12731,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13116,7 +12786,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13171,7 +12841,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13226,7 +12896,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13281,7 +12951,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13336,7 +13006,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13391,7 +13061,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13446,7 +13116,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13501,7 +13171,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13556,7 +13226,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13611,7 +13281,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13666,7 +13336,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13721,7 +13391,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13776,7 +13446,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13831,7 +13501,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13886,7 +13556,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13941,7 +13611,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -13996,7 +13666,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14051,7 +13721,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14106,7 +13776,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14161,7 +13831,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14216,7 +13886,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14271,7 +13941,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14326,7 +13996,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-27",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14381,7 +14051,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14436,7 +14106,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14491,7 +14161,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14546,7 +14216,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-11-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14601,7 +14271,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14656,7 +14326,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14711,7 +14381,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14766,7 +14436,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14821,7 +14491,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14876,7 +14546,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14931,7 +14601,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -14986,7 +14656,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15041,7 +14711,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15096,7 +14766,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15151,7 +14821,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15206,7 +14876,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15261,7 +14931,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15316,7 +14986,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15371,7 +15041,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15426,7 +15096,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15481,7 +15151,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15536,7 +15206,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15591,7 +15261,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15646,7 +15316,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15701,7 +15371,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15756,7 +15426,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15811,7 +15481,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15866,7 +15536,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15921,7 +15591,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -15976,7 +15646,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16031,7 +15701,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16086,7 +15756,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16141,7 +15811,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16196,7 +15866,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16251,7 +15921,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16306,7 +15976,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16361,7 +16031,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16416,7 +16086,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16471,7 +16141,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16526,7 +16196,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16581,7 +16251,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16636,7 +16306,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16691,7 +16361,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16746,7 +16416,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16801,7 +16471,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16856,7 +16526,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16911,7 +16581,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -16966,7 +16636,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17021,7 +16691,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17076,7 +16746,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17131,7 +16801,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17186,7 +16856,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17241,7 +16911,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17296,7 +16966,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17351,7 +17021,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17406,7 +17076,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17461,7 +17131,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17516,7 +17186,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17571,7 +17241,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17626,7 +17296,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17681,7 +17351,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17736,7 +17406,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17791,7 +17461,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17846,7 +17516,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17901,7 +17571,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -17956,7 +17626,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18011,7 +17681,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18066,7 +17736,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18121,7 +17791,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18176,7 +17846,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18231,7 +17901,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18286,7 +17956,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18341,7 +18011,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18396,7 +18066,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18451,7 +18121,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18506,7 +18176,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18561,7 +18231,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18616,7 +18286,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18671,7 +18341,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18726,7 +18396,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18781,7 +18451,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18836,7 +18506,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18891,7 +18561,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -18946,7 +18616,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19001,7 +18671,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19056,7 +18726,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19111,7 +18781,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19166,7 +18836,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19221,7 +18891,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19276,7 +18946,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19331,7 +19001,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19386,7 +19056,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19441,7 +19111,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19496,7 +19166,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19551,7 +19221,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19606,7 +19276,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19661,7 +19331,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19716,7 +19386,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19771,7 +19441,7 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   },
   {
@@ -19826,7 +19496,227 @@
    "source_name": "National Park Service (Roosevelt sites)",
    "also_listed": [],
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-05-02T11:00:00-04:00",
+   "end": "2027-05-02T11:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "30447b05345ec917",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-05-02T12:00:00-04:00",
+   "end": "2027-05-02T12:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "fbe97b7b8b307bf7",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-05-02T14:00:00-04:00",
+   "end": "2027-05-02T14:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "652e67d981f96e4c",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "region_label": "New York, NY"
+  },
+  {
+   "source": "nps",
+   "source_event_id": "6EDF053C-C210-BD98-EB826C1AD4526045",
+   "title": "House Tour",
+   "start": "2027-05-02T15:00:00-04:00",
+   "end": "2027-05-02T15:45:00-04:00",
+   "all_day": false,
+   "timezone": "America/New_York",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=6EDF053C-C210-BD98-EB826C1AD4526045",
+   "description": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "image": null,
+   "attendance": "in_person",
+   "online_url": null,
+   "cost": "free",
+   "cost_note": "House tours are free.",
+   "price_min": null,
+   "price_max": null,
+   "registration_required": true,
+   "registration_url": "https://www.nps.gov/thrb/planyourvisit/guidedtours.htm",
+   "venue": {
+    "name": "Theodore Roosevelt Birthplace National Historic Site",
+    "address": "The tour is inside the brownstone at 28 E 20th St, New York, NY 10029",
+    "city": "New York",
+    "region": "NY",
+    "postal_code": null,
+    "country": "US",
+    "lat": 40.738672,
+    "lon": -73.988962
+   },
+   "organizer": "Theodore Roosevelt Birthplace National Historic Site",
+   "kind": "tour",
+   "categories": [
+    "Guided Tour"
+   ],
+   "audiences": [],
+   "recurring": true,
+   "series_id": "82f0541ffe89",
+   "status": "scheduled",
+   "relevance": "core",
+   "matched_terms": [],
+   "accessibility": null,
+   "extra": {
+    "park_code": "thrb",
+    "nps_category": "Regular Event",
+    "reservation_info": "Registration for parties of fewer than 10 people must be done in-person on the day of the desired tour. No phone or email reservations may be made in advance, except for parties of 10 or more people. Parties of 10 or more people are restricted to a designated 10:00-11:00 time slot only, and they must reserve at least 2 weeks in advance.",
+    "contact": "thrb_info@nps.gov"
+   },
+   "id": "619fc6675f82f91a",
+   "summary": "Take a tour of 5 recreated period rooms and learn about Theodore Roosevelt's early life in New York City!",
+   "source_name": "National Park Service (Roosevelt sites)",
+   "also_listed": [],
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
    "region_label": "New York, NY"
   }
  ]

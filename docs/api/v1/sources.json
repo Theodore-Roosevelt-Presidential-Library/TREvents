@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:22:00+00:00",
+ "generated": "2027-01-02T10:22:40+00:00",
  "site": "https://trevents.labs.trlibrary.com",
  "fields": "https://trevents.labs.trlibrary.com/api/v1/fields.json",
  "sources": [
@@ -11,11 +11,11 @@
    "type": "core",
    "region": "Medora, ND",
    "ok": true,
-   "count": 119,
+   "count": 118,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:02+00:00",
-   "seconds": 26.0
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:20:49+00:00",
+   "seconds": 24.8
   },
   {
    "id": "nps",
@@ -25,11 +25,11 @@
    "type": "core",
    "region": "NY, DC, ND",
    "ok": true,
-   "count": 361,
+   "count": 358,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:28+00:00",
-   "seconds": 1.1
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:14+00:00",
+   "seconds": 1.5
   },
   {
    "id": "trsite",
@@ -41,9 +41,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:29+00:00",
-   "seconds": 0.6
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:15+00:00",
+   "seconds": 0.4
   },
   {
    "id": "fosh",
@@ -55,9 +55,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:29+00:00",
-   "seconds": 14.5
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:15+00:00",
+   "seconds": 8.1
   },
   {
    "id": "tra",
@@ -69,9 +69,9 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:44+00:00",
-   "seconds": 1.5
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:24+00:00",
+   "seconds": 1.4
   },
   {
    "id": "trc",
@@ -83,9 +83,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:45+00:00",
-   "seconds": 0.1
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:25+00:00",
+   "seconds": 0.2
   },
   {
    "id": "chautauqua",
@@ -97,8 +97,8 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:45+00:00",
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:25+00:00",
    "seconds": 0.3
   },
   {
@@ -111,8 +111,8 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:46+00:00",
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:25+00:00",
    "seconds": 2.4
   },
   {
@@ -125,9 +125,9 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:48+00:00",
-   "seconds": 2.0
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:28+00:00",
+   "seconds": 1.8
   },
   {
    "id": "loc",
@@ -139,9 +139,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:50+00:00",
-   "seconds": 7.5
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:21:29+00:00",
+   "seconds": 68.2
   },
   {
    "id": "nara",
@@ -153,8 +153,8 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:58+00:00",
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:22:38+00:00",
    "seconds": 0.7
   },
   {
@@ -167,9 +167,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:58+00:00",
-   "seconds": 0.4
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:22:38+00:00",
+   "seconds": 0.5
   },
   {
    "id": "whha",
@@ -181,9 +181,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:59+00:00",
-   "seconds": 0.8
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:22:39+00:00",
+   "seconds": 0.7
   },
   {
    "id": "amnh",
@@ -195,9 +195,9 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_success": "2027-01-01",
-   "checked": "2027-01-01T10:21:59+00:00",
-   "seconds": 0.7
+   "last_success": "2027-01-02",
+   "checked": "2027-01-02T10:22:40+00:00",
+   "seconds": 0.8
   }
  ]
 }
